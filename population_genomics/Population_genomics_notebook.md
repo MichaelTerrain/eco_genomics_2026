@@ -325,7 +325,7 @@ ggsave(paste0(OUTDIR, "/TajD/tajimasD_by_site.png"), plot = tajd_plot, width = 4
 
 ------------------------------------------------------------------------
 
-# \# Population Genomics Notebook
+## Population Genomics Notebook
 
 **Course**: Intro Ecological Genomics - Fall 2026
 
@@ -397,5 +397,71 @@ ggsave(paste0(OUTDIR,"/baypass_omega.png"), width = 7, height = 6)
 -   its thursday
 
 -   psouth
+
+**Next Steps?**
+
+------------------------------------------------------------------------
+
+## Population Genomics Notebook
+
+**Course**: Intro Ecological Genomics - Fall 2026
+
+**Name**: Michael O'Connor
+
+------------------------------------------------------------------------
+
+## 10.03.2026 - Genes and Gene Ontology
+
+-   Go Terms
+
+-   Review what Gene ontol is
+
+-   SnpEff
+
+-   push notes to github
+
+**Working Directory:**
+
+`~/Projects/eco_genomics_2026/population_genomics/mydata`
+
+**Input Files**:
+
+`/gpfs1/cl/biol3990/PopulationGenomics/Genes/`
+
+**Output Files**:
+
+`~/Projects/eco_genomics_2026/population_genomics/Population_genomics_Transcriptomics.notebook.md`
+
+`~/Projects/eco_genomics_2026/population_genomics/mydata/myresults/`
+
+**Programs and dependencies**:
+
+-   `R Version 4.5.1-tidyverse`
+
+-   `R-Studio`
+
+-   `VACC`
+
+**Code**:
+
+``` r
+##creating the gene universe - all genes in experiment 
+snp2gene <- read.delim(snp2gene_file, header = FALSE,
+                       col.names = c("CHROM", "POS", "GeneId"))
+universe <- unique(snp2gene$GeneId)
+length(universe)
+
+mean(universe %in% names(gene2GO))    # proportion of universe genes with GO terms
+```
+
+**Figures:**
+
+![](~/Projects/eco_genomics_2026/population_genomics/myfigures/topGO_BP_.png)
+
+![](~/Projects/eco_genomics_2026/population_genomics/myfigures/annocount.png)
+
+**Notes/Observation**:
+
+-   its tuesday
 
 **Next Steps?**
