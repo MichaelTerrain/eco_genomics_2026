@@ -1,0 +1,7 @@
+
+	Wilcoxon signed rank test with continuity correction
+
+data:  pi_wide[[north]] and pi_wide[[south]]
+V = 27811, p-value < 2.2e-16
+alternative hypothesis: true location shift is not equal to 0
+

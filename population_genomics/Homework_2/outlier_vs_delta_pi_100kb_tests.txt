@@ -1,0 +1,14 @@
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  x by g
+W = 370090, p-value = 5.708e-09
+alternative hypothesis: true location shift is not equal to 0
+
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  x by g
+W = 182416, p-value = 0.02053
+alternative hypothesis: true location shift is not equal to 0
+

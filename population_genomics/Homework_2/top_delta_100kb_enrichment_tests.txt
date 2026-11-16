@@ -1,0 +1,24 @@
+
+	Fisher's Exact Test for Count Data
+
+data:  table(a, b)
+p-value = 0.01187
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.05486473 0.82003728
+sample estimates:
+odds ratio 
+ 0.2713279 
+
+
+	Fisher's Exact Test for Count Data
+
+data:  table(a, b)
+p-value = 0.06435
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.00436256 1.01107573
+sample estimates:
+odds ratio 
+ 0.1749355 
+

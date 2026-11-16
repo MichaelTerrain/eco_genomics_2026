@@ -1,0 +1,56 @@
+$north_low_vs_XtX
+
+	Fisher's Exact Test for Count Data
+
+data:  table(a, b)
+p-value = 0.001179
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 1.390871 3.889332
+sample estimates:
+odds ratio 
+   2.37627 
+
+
+$north_low_vs_FST
+
+	Fisher's Exact Test for Count Data
+
+data:  table(a, b)
+p-value = 0.8193
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.1939658 1.9796527
+sample estimates:
+odds ratio 
+ 0.7349584 
+
+
+$south_low_vs_XtX
+
+	Fisher's Exact Test for Count Data
+
+data:  table(a, b)
+p-value = 4.765e-06
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 1.928292 4.971226
+sample estimates:
+odds ratio 
+  3.145258 
+
+
+$south_low_vs_FST
+
+	Fisher's Exact Test for Count Data
+
+data:  table(a, b)
+p-value = 0.6533
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.4021106 2.6290553
+sample estimates:
+odds ratio 
+  1.139949 
+
+

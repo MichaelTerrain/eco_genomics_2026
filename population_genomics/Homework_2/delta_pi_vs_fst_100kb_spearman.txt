@@ -1,0 +1,10 @@
+
+	Spearman's rank correlation rho
+
+data:  pi_wide$delta_pi and pi_wide$fst_100kb
+S = 4127844814, p-value = 6.654e-08
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+       rho 
+0.09812006 
+
