@@ -1,0 +1,18 @@
+PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)
+Options in effect:
+  --allow-extra-chr
+  --double-id
+  --indep-pairwise 50 10 0.5
+  --out Lg_LD_0.5
+  --vcf yourdata.vcf.gz
+
+Hostname: node301.cluster
+Working directory: /gpfs1/home/m/b/mboconno/Projects/eco_genomics_2026
+Start time: Mon Nov 16 13:42:20 2026
+
+Random number seed: 1794854540
+1031010 MB RAM detected; reserving 515505 MB for main workspace.
+Error: Failed to open yourdata.vcf.gz. (--vcf expects a complete filename; did
+you forget '.vcf' at the end?)
+
+End time: Mon Nov 16 13:42:20 2026
