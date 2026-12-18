@@ -1,0 +1,12 @@
+Starting HaliD: HaliD_02.bed
+Running HaliD_02.bed K=5
+Running HaliD_02.bed K=4
+Running HaliD_02.bed K=3
+Running HaliD_02.bed K=2
+Running HaliD_02.bed K=1
+K=1, CV error=0.46661
+K=2, CV error=0.46881
+K=3, CV error=0.48126
+K=4, CV error=0.49977
+K=5, CV error=0.51112
+Finished HaliD

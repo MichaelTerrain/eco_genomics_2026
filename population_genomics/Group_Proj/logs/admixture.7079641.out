@@ -1,0 +1,1284 @@
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 8.069	Loglikelihood: -2.29933e+08	(delta): 2.76136e+08
+2 (EM) 	Elapsed: 8.385	Loglikelihood: -2.29933e+08	(delta): 2.98023e-08
+3 (EM) 	Elapsed: 8.184	Loglikelihood: -2.29933e+08	(delta): 0
+4 (EM) 	Elapsed: 8.317	Loglikelihood: -2.29933e+08	(delta): 0
+5 (EM) 	Elapsed: 7.942	Loglikelihood: -2.29933e+08	(delta): -2.98023e-08
+Initial loglikelihood: -2.29933e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 18.402	Loglikelihood: -2.29933e+08	(delta): 2.98023e-08
+Summary: 
+Converged in 1 iterations (62.539 sec)
+Loglikelihood: -229932828.400206
+CV error (K=1): 0.48562
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 13.392	Loglikelihood: -2.40347e+08	(delta): 1.93966e+08
+2 (EM) 	Elapsed: 14.8	Loglikelihood: -2.33243e+08	(delta): 7.10463e+06
+3 (EM) 	Elapsed: 12.682	Loglikelihood: -2.3139e+08	(delta): 1.85315e+06
+4 (EM) 	Elapsed: 13.334	Loglikelihood: -2.30517e+08	(delta): 872114
+5 (EM) 	Elapsed: 12.43	Loglikelihood: -2.30083e+08	(delta): 434365
+Initial loglikelihood: -2.30083e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 30.652	Loglikelihood: -2.29652e+08	(delta): 430634
+2 (QN/Block) 	Elapsed: 29.339	Loglikelihood: -2.29175e+08	(delta): 477798
+3 (QN/Block) 	Elapsed: 31.586	Loglikelihood: -2.28896e+08	(delta): 278401
+4 (QN/Block) 	Elapsed: 30.756	Loglikelihood: -2.28873e+08	(delta): 23720.4
+5 (QN/Block) 	Elapsed: 29.821	Loglikelihood: -2.28857e+08	(delta): 15512.2
+6 (QN/Block) 	Elapsed: 29.524	Loglikelihood: -2.28855e+08	(delta): 2143.99
+7 (QN/Block) 	Elapsed: 31.433	Loglikelihood: -2.28855e+08	(delta): 328.452
+8 (QN/Block) 	Elapsed: 30.086	Loglikelihood: -2.28855e+08	(delta): 50.9295
+9 (QN/Block) 	Elapsed: 28.573	Loglikelihood: -2.28855e+08	(delta): 7.88431
+10 (QN/Block) 	Elapsed: 29.768	Loglikelihood: -2.28854e+08	(delta): 6.60366
+11 (QN/Block) 	Elapsed: 29.904	Loglikelihood: -2.28854e+08	(delta): 5.74866
+12 (QN/Block) 	Elapsed: 29.944	Loglikelihood: -2.28854e+08	(delta): 4.79894
+13 (QN/Block) 	Elapsed: 30.394	Loglikelihood: -2.28854e+08	(delta): 1.95802
+14 (QN/Block) 	Elapsed: 30.426	Loglikelihood: -2.28854e+08	(delta): 0.402881
+15 (QN/Block) 	Elapsed: 30.406	Loglikelihood: -2.28854e+08	(delta): 0.284278
+16 (QN/Block) 	Elapsed: 33.62	Loglikelihood: -2.28854e+08	(delta): 0.211046
+17 (QN/Block) 	Elapsed: 32.359	Loglikelihood: -2.28854e+08	(delta): 0.137212
+18 (QN/Block) 	Elapsed: 32.328	Loglikelihood: -2.28854e+08	(delta): 0.029333
+19 (QN/Block) 	Elapsed: 30.993	Loglikelihood: -2.28854e+08	(delta): 0.00847948
+20 (QN/Block) 	Elapsed: 31.564	Loglikelihood: -2.28854e+08	(delta): 0.00373691
+21 (QN/Block) 	Elapsed: 31.605	Loglikelihood: -2.28854e+08	(delta): 0.00514811
+22 (QN/Block) 	Elapsed: 30.646	Loglikelihood: -2.28854e+08	(delta): 0.00368252
+23 (QN/Block) 	Elapsed: 32.684	Loglikelihood: -2.28854e+08	(delta): 0.00640601
+24 (QN/Block) 	Elapsed: 31.749	Loglikelihood: -2.28854e+08	(delta): 0.000970632
+25 (QN/Block) 	Elapsed: 29.008	Loglikelihood: -2.28854e+08	(delta): 0.000471771
+26 (QN/Block) 	Elapsed: 31.235	Loglikelihood: -2.28854e+08	(delta): 5.95152e-05
+Summary: 
+Converged in 26 iterations (883.106 sec)
+Loglikelihood: -228854484.067169
+Fst divergences between estimated populations: 
+	Pop0	
+Pop0	
+Pop1	0.039	
+CV error (K=2): 0.48416
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 17.615	Loglikelihood: -2.42736e+08	(delta): 1.62997e+08
+2 (EM) 	Elapsed: 16.355	Loglikelihood: -2.34906e+08	(delta): 7.83e+06
+3 (EM) 	Elapsed: 15.99	Loglikelihood: -2.32794e+08	(delta): 2.11142e+06
+4 (EM) 	Elapsed: 15.896	Loglikelihood: -2.31646e+08	(delta): 1.14844e+06
+5 (EM) 	Elapsed: 16.49	Loglikelihood: -2.30914e+08	(delta): 731811
+Initial loglikelihood: -2.30914e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 46.164	Loglikelihood: -2.29106e+08	(delta): 1.80832e+06
+2 (QN/Block) 	Elapsed: 46.188	Loglikelihood: -2.28163e+08	(delta): 942994
+3 (QN/Block) 	Elapsed: 47.641	Loglikelihood: -2.28059e+08	(delta): 103448
+4 (QN/Block) 	Elapsed: 46.976	Loglikelihood: -2.28045e+08	(delta): 14622.9
+5 (QN/Block) 	Elapsed: 45.582	Loglikelihood: -2.28035e+08	(delta): 10138.1
+6 (QN/Block) 	Elapsed: 47.546	Loglikelihood: -2.28026e+08	(delta): 8346.91
+7 (QN/Block) 	Elapsed: 49.494	Loglikelihood: -2.28021e+08	(delta): 4860.66
+8 (QN/Block) 	Elapsed: 47.175	Loglikelihood: -2.28017e+08	(delta): 4939.16
+9 (QN/Block) 	Elapsed: 46.879	Loglikelihood: -2.28011e+08	(delta): 5104.72
+10 (QN/Block) 	Elapsed: 45.12	Loglikelihood: -2.28005e+08	(delta): 6049.61
+11 (QN/Block) 	Elapsed: 47.694	Loglikelihood: -2.28004e+08	(delta): 1269.5
+12 (QN/Block) 	Elapsed: 46.969	Loglikelihood: -2.28003e+08	(delta): 1023.21
+13 (QN/Block) 	Elapsed: 47.436	Loglikelihood: -2.28002e+08	(delta): 1281.96
+14 (QN/Block) 	Elapsed: 46.416	Loglikelihood: -2.28001e+08	(delta): 661.435
+15 (QN/Block) 	Elapsed: 46.859	Loglikelihood: -2.28001e+08	(delta): 528.8
+16 (QN/Block) 	Elapsed: 46.154	Loglikelihood: -2.28e+08	(delta): 179.185
+17 (QN/Block) 	Elapsed: 46.787	Loglikelihood: -2.28e+08	(delta): 276.089
+18 (QN/Block) 	Elapsed: 46.746	Loglikelihood: -2.28e+08	(delta): 155.202
+19 (QN/Block) 	Elapsed: 46.333	Loglikelihood: -2.28e+08	(delta): 167.103
+20 (QN/Block) 	Elapsed: 47.098	Loglikelihood: -2.28e+08	(delta): 72.8708
+21 (QN/Block) 	Elapsed: 48.219	Loglikelihood: -2.28e+08	(delta): 64.8311
+22 (QN/Block) 	Elapsed: 47.444	Loglikelihood: -2.28e+08	(delta): 34.1239
+23 (QN/Block) 	Elapsed: 46.568	Loglikelihood: -2.28e+08	(delta): 56.6299
+24 (QN/Block) 	Elapsed: 46.862	Loglikelihood: -2.28e+08	(delta): 26.2374
+25 (QN/Block) 	Elapsed: 46.14	Loglikelihood: -2.28e+08	(delta): 46.0027
+26 (QN/Block) 	Elapsed: 46.264	Loglikelihood: -2.28e+08	(delta): 22.245
+27 (QN/Block) 	Elapsed: 46.59	Loglikelihood: -2.28e+08	(delta): 19.3436
+28 (QN/Block) 	Elapsed: 45.362	Loglikelihood: -2.28e+08	(delta): 12.6869
+29 (QN/Block) 	Elapsed: 47.348	Loglikelihood: -2.27999e+08	(delta): 10.3711
+30 (QN/Block) 	Elapsed: 47.583	Loglikelihood: -2.27999e+08	(delta): 6.54618
+31 (QN/Block) 	Elapsed: 46.446	Loglikelihood: -2.27999e+08	(delta): 55.0077
+32 (QN/Block) 	Elapsed: 46.178	Loglikelihood: -2.27999e+08	(delta): 34.9788
+33 (QN/Block) 	Elapsed: 45.01	Loglikelihood: -2.27999e+08	(delta): 21.5717
+34 (QN/Block) 	Elapsed: 46.343	Loglikelihood: -2.27999e+08	(delta): 5.24212
+35 (QN/Block) 	Elapsed: 45.435	Loglikelihood: -2.27999e+08	(delta): 16.9686
+36 (QN/Block) 	Elapsed: 47.083	Loglikelihood: -2.27999e+08	(delta): 6.38251
+37 (QN/Block) 	Elapsed: 45.791	Loglikelihood: -2.27999e+08	(delta): 11.1986
+38 (QN/Block) 	Elapsed: 46.995	Loglikelihood: -2.27999e+08	(delta): 6.3286
+39 (QN/Block) 	Elapsed: 47.862	Loglikelihood: -2.27999e+08	(delta): 5.73454
+40 (QN/Block) 	Elapsed: 46.444	Loglikelihood: -2.27999e+08	(delta): 6.13587
+41 (QN/Block) 	Elapsed: 46.891	Loglikelihood: -2.27999e+08	(delta): 5.19114
+42 (QN/Block) 	Elapsed: 44.814	Loglikelihood: -2.27999e+08	(delta): 1.19859
+43 (QN/Block) 	Elapsed: 44.788	Loglikelihood: -2.27999e+08	(delta): 19.5269
+44 (QN/Block) 	Elapsed: 46.646	Loglikelihood: -2.27999e+08	(delta): 17.6249
+45 (QN/Block) 	Elapsed: 46.868	Loglikelihood: -2.27999e+08	(delta): 12.6004
+46 (QN/Block) 	Elapsed: 46.513	Loglikelihood: -2.27999e+08	(delta): 7.33126
+47 (QN/Block) 	Elapsed: 46.607	Loglikelihood: -2.27999e+08	(delta): 3.03655
+48 (QN/Block) 	Elapsed: 46.802	Loglikelihood: -2.27999e+08	(delta): 6.95003
+49 (QN/Block) 	Elapsed: 46.443	Loglikelihood: -2.27999e+08	(delta): 4.29175
+50 (QN/Block) 	Elapsed: 44.773	Loglikelihood: -2.27999e+08	(delta): 2.32671
+51 (QN/Block) 	Elapsed: 46.459	Loglikelihood: -2.27999e+08	(delta): 1.8556
+52 (QN/Block) 	Elapsed: 44.697	Loglikelihood: -2.27999e+08	(delta): 7.13477
+53 (QN/Block) 	Elapsed: 46.313	Loglikelihood: -2.27999e+08	(delta): 3.02994
+54 (QN/Block) 	Elapsed: 46.899	Loglikelihood: -2.27999e+08	(delta): 0.758384
+55 (QN/Block) 	Elapsed: 46.187	Loglikelihood: -2.27999e+08	(delta): 2.96066
+56 (QN/Block) 	Elapsed: 47.217	Loglikelihood: -2.27999e+08	(delta): 2.54225
+57 (QN/Block) 	Elapsed: 46.79	Loglikelihood: -2.27999e+08	(delta): 1.69282
+58 (QN/Block) 	Elapsed: 45.807	Loglikelihood: -2.27999e+08	(delta): 3.6978
+59 (QN/Block) 	Elapsed: 47.488	Loglikelihood: -2.27999e+08	(delta): 2.53809
+60 (QN/Block) 	Elapsed: 47.517	Loglikelihood: -2.27999e+08	(delta): 2.53848
+61 (QN/Block) 	Elapsed: 46.737	Loglikelihood: -2.27999e+08	(delta): 0.725604
+62 (QN/Block) 	Elapsed: 45.936	Loglikelihood: -2.27999e+08	(delta): 0.363281
+63 (QN/Block) 	Elapsed: 46.795	Loglikelihood: -2.27999e+08	(delta): 1.00006
+64 (QN/Block) 	Elapsed: 46.865	Loglikelihood: -2.27999e+08	(delta): 0.672029
+65 (QN/Block) 	Elapsed: 48.611	Loglikelihood: -2.27999e+08	(delta): 0.572764
+66 (QN/Block) 	Elapsed: 46.302	Loglikelihood: -2.27999e+08	(delta): 3.06562
+67 (QN/Block) 	Elapsed: 46.616	Loglikelihood: -2.27999e+08	(delta): 1.69171
+68 (QN/Block) 	Elapsed: 44.856	Loglikelihood: -2.27999e+08	(delta): 0.693822
+69 (QN/Block) 	Elapsed: 46.47	Loglikelihood: -2.27999e+08	(delta): 4.32799
+70 (QN/Block) 	Elapsed: 46.94	Loglikelihood: -2.27999e+08	(delta): 2.33663
+71 (QN/Block) 	Elapsed: 46.9	Loglikelihood: -2.27999e+08	(delta): 2.48432
+72 (QN/Block) 	Elapsed: 47.811	Loglikelihood: -2.27999e+08	(delta): 0.408271
+73 (QN/Block) 	Elapsed: 48.14	Loglikelihood: -2.27999e+08	(delta): 0.685735
+74 (QN/Block) 	Elapsed: 49.825	Loglikelihood: -2.27999e+08	(delta): 0.181151
+75 (QN/Block) 	Elapsed: 47.291	Loglikelihood: -2.27999e+08	(delta): 0.103111
+76 (QN/Block) 	Elapsed: 47.718	Loglikelihood: -2.27999e+08	(delta): 3.4751
+77 (QN/Block) 	Elapsed: 46.109	Loglikelihood: -2.27999e+08	(delta): 4.12446
+78 (QN/Block) 	Elapsed: 47.465	Loglikelihood: -2.27999e+08	(delta): 0.0430557
+79 (QN/Block) 	Elapsed: 46.475	Loglikelihood: -2.27999e+08	(delta): 0.278271
+80 (QN/Block) 	Elapsed: 46.487	Loglikelihood: -2.27999e+08	(delta): 0.609236
+81 (QN/Block) 	Elapsed: 45.924	Loglikelihood: -2.27999e+08	(delta): 0.274496
+82 (QN/Block) 	Elapsed: 46.998	Loglikelihood: -2.27999e+08	(delta): 0.0959485
+83 (QN/Block) 	Elapsed: 47.152	Loglikelihood: -2.27999e+08	(delta): 0.143097
+84 (QN/Block) 	Elapsed: 47.106	Loglikelihood: -2.27999e+08	(delta): 0.771252
+85 (QN/Block) 	Elapsed: 47.036	Loglikelihood: -2.27999e+08	(delta): 0.253238
+86 (QN/Block) 	Elapsed: 44.806	Loglikelihood: -2.27999e+08	(delta): 0.0235592
+87 (QN/Block) 	Elapsed: 45.538	Loglikelihood: -2.27999e+08	(delta): 0.0374998
+88 (QN/Block) 	Elapsed: 46.572	Loglikelihood: -2.27999e+08	(delta): 0.329565
+89 (QN/Block) 	Elapsed: 46.22	Loglikelihood: -2.27999e+08	(delta): 0.0312897
+90 (QN/Block) 	Elapsed: 45.88	Loglikelihood: -2.27999e+08	(delta): 0.0440551
+91 (QN/Block) 	Elapsed: 45.989	Loglikelihood: -2.27999e+08	(delta): 0.0101068
+92 (QN/Block) 	Elapsed: 45.545	Loglikelihood: -2.27999e+08	(delta): 0.065447
+93 (QN/Block) 	Elapsed: 45.796	Loglikelihood: -2.27999e+08	(delta): 0.0303145
+94 (QN/Block) 	Elapsed: 44.933	Loglikelihood: -2.27999e+08	(delta): 0.00874692
+95 (QN/Block) 	Elapsed: 45.955	Loglikelihood: -2.27999e+08	(delta): 0.00636038
+96 (QN/Block) 	Elapsed: 46.405	Loglikelihood: -2.27999e+08	(delta): 0.0405693
+97 (QN/Block) 	Elapsed: 47.143	Loglikelihood: -2.27999e+08	(delta): 0.014322
+98 (QN/Block) 	Elapsed: 46.614	Loglikelihood: -2.27999e+08	(delta): 0.00603577
+99 (QN/Block) 	Elapsed: 46.968	Loglikelihood: -2.27999e+08	(delta): 0.00893915
+100 (QN/Block) 	Elapsed: 47.652	Loglikelihood: -2.27999e+08	(delta): 0.0017997
+101 (QN/Block) 	Elapsed: 47.441	Loglikelihood: -2.27999e+08	(delta): 0.00603804
+102 (QN/Block) 	Elapsed: 45.386	Loglikelihood: -2.27999e+08	(delta): 0.00442505
+103 (QN/Block) 	Elapsed: 45.818	Loglikelihood: -2.27999e+08	(delta): 0.00283527
+104 (QN/Block) 	Elapsed: 45.954	Loglikelihood: -2.27999e+08	(delta): 0.00105247
+105 (QN/Block) 	Elapsed: 46.275	Loglikelihood: -2.27999e+08	(delta): 0.00333318
+106 (QN/Block) 	Elapsed: 44.931	Loglikelihood: -2.27999e+08	(delta): 0.000885516
+107 (QN/Block) 	Elapsed: 44.709	Loglikelihood: -2.27999e+08	(delta): 0.00131994
+108 (QN/Block) 	Elapsed: 44.691	Loglikelihood: -2.27999e+08	(delta): 0.000962794
+109 (QN/Block) 	Elapsed: 47.374	Loglikelihood: -2.27999e+08	(delta): 0.000660419
+110 (QN/Block) 	Elapsed: 46.234	Loglikelihood: -2.27999e+08	(delta): 0.000674963
+111 (QN/Block) 	Elapsed: 46.242	Loglikelihood: -2.27999e+08	(delta): 0.000813574
+112 (QN/Block) 	Elapsed: 45.214	Loglikelihood: -2.27999e+08	(delta): 0.000461727
+113 (QN/Block) 	Elapsed: 44.858	Loglikelihood: -2.27999e+08	(delta): 0.000445485
+114 (QN/Block) 	Elapsed: 46.891	Loglikelihood: -2.27999e+08	(delta): 0.00049296
+115 (QN/Block) 	Elapsed: 45.828	Loglikelihood: -2.27999e+08	(delta): 0.00052315
+116 (QN/Block) 	Elapsed: 45.016	Loglikelihood: -2.27999e+08	(delta): 0.000277966
+117 (QN/Block) 	Elapsed: 46.274	Loglikelihood: -2.27999e+08	(delta): 0.000315666
+118 (QN/Block) 	Elapsed: 47.623	Loglikelihood: -2.27999e+08	(delta): 0.000371277
+119 (QN/Block) 	Elapsed: 45.986	Loglikelihood: -2.27999e+08	(delta): 0.000330836
+120 (QN/Block) 	Elapsed: 46.878	Loglikelihood: -2.27999e+08	(delta): 0.00019455
+121 (QN/Block) 	Elapsed: 45.027	Loglikelihood: -2.27999e+08	(delta): 0.000192314
+122 (QN/Block) 	Elapsed: 47.598	Loglikelihood: -2.27999e+08	(delta): 0.000316948
+123 (QN/Block) 	Elapsed: 46.291	Loglikelihood: -2.27999e+08	(delta): 0.000213712
+124 (QN/Block) 	Elapsed: 46.988	Loglikelihood: -2.27999e+08	(delta): 0.000151306
+125 (QN/Block) 	Elapsed: 46.404	Loglikelihood: -2.27999e+08	(delta): 9.96292e-05
+Summary: 
+Converged in 125 iterations (5952.72 sec)
+Loglikelihood: -227999179.224949
+Fst divergences between estimated populations: 
+	Pop0	Pop1	
+Pop0	
+Pop1	0.058	
+Pop2	0.033	0.049	
+CV error (K=3): 0.48342
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 18.214	Loglikelihood: -2.43171e+08	(delta): 1.48953e+08
+2 (EM) 	Elapsed: 19.336	Loglikelihood: -2.35312e+08	(delta): 7.85905e+06
+3 (EM) 	Elapsed: 18.398	Loglikelihood: -2.33278e+08	(delta): 2.03428e+06
+4 (EM) 	Elapsed: 19.514	Loglikelihood: -2.3213e+08	(delta): 1.14762e+06
+5 (EM) 	Elapsed: 18.16	Loglikelihood: -2.31353e+08	(delta): 777237
+Initial loglikelihood: -2.31353e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 50.368	Loglikelihood: -2.28723e+08	(delta): 2.63063e+06
+2 (QN/Block) 	Elapsed: 52.197	Loglikelihood: -2.27875e+08	(delta): 847331
+3 (QN/Block) 	Elapsed: 54.223	Loglikelihood: -2.27703e+08	(delta): 172358
+4 (QN/Block) 	Elapsed: 56.734	Loglikelihood: -2.27589e+08	(delta): 114108
+5 (QN/Block) 	Elapsed: 53.37	Loglikelihood: -2.27572e+08	(delta): 16252.1
+6 (QN/Block) 	Elapsed: 52.997	Loglikelihood: -2.27558e+08	(delta): 14253.6
+7 (QN/Block) 	Elapsed: 53.273	Loglikelihood: -2.27551e+08	(delta): 7168.86
+8 (QN/Block) 	Elapsed: 52.906	Loglikelihood: -2.27535e+08	(delta): 15922.8
+9 (QN/Block) 	Elapsed: 53.595	Loglikelihood: -2.27529e+08	(delta): 6044.15
+10 (QN/Block) 	Elapsed: 52.285	Loglikelihood: -2.27525e+08	(delta): 3776.23
+11 (QN/Block) 	Elapsed: 52.908	Loglikelihood: -2.27523e+08	(delta): 2364.98
+12 (QN/Block) 	Elapsed: 54.891	Loglikelihood: -2.27519e+08	(delta): 3637.85
+13 (QN/Block) 	Elapsed: 54.655	Loglikelihood: -2.27519e+08	(delta): 485.221
+14 (QN/Block) 	Elapsed: 53.358	Loglikelihood: -2.27518e+08	(delta): 355.033
+15 (QN/Block) 	Elapsed: 54.29	Loglikelihood: -2.27518e+08	(delta): 321.991
+16 (QN/Block) 	Elapsed: 53.904	Loglikelihood: -2.27518e+08	(delta): 472.414
+17 (QN/Block) 	Elapsed: 58.375	Loglikelihood: -2.27517e+08	(delta): 425.017
+18 (QN/Block) 	Elapsed: 57.501	Loglikelihood: -2.27517e+08	(delta): 523.734
+19 (QN/Block) 	Elapsed: 59.38	Loglikelihood: -2.27516e+08	(delta): 344.015
+20 (QN/Block) 	Elapsed: 54.739	Loglikelihood: -2.27516e+08	(delta): 550.595
+21 (QN/Block) 	Elapsed: 54.586	Loglikelihood: -2.27515e+08	(delta): 531.454
+22 (QN/Block) 	Elapsed: 54.74	Loglikelihood: -2.27515e+08	(delta): 308.742
+23 (QN/Block) 	Elapsed: 54.235	Loglikelihood: -2.27515e+08	(delta): 429.706
+24 (QN/Block) 	Elapsed: 55.185	Loglikelihood: -2.27514e+08	(delta): 274.557
+25 (QN/Block) 	Elapsed: 55.491	Loglikelihood: -2.27514e+08	(delta): 440.741
+26 (QN/Block) 	Elapsed: 55.337	Loglikelihood: -2.27514e+08	(delta): 157.532
+27 (QN/Block) 	Elapsed: 56.76	Loglikelihood: -2.27514e+08	(delta): 76.1536
+28 (QN/Block) 	Elapsed: 57.278	Loglikelihood: -2.27513e+08	(delta): 219.505
+29 (QN/Block) 	Elapsed: 54.535	Loglikelihood: -2.27513e+08	(delta): 94.7123
+30 (QN/Block) 	Elapsed: 54.526	Loglikelihood: -2.27513e+08	(delta): 92.749
+31 (QN/Block) 	Elapsed: 51.844	Loglikelihood: -2.27513e+08	(delta): 44.515
+32 (QN/Block) 	Elapsed: 56.693	Loglikelihood: -2.27513e+08	(delta): 78.0365
+33 (QN/Block) 	Elapsed: 53.674	Loglikelihood: -2.27513e+08	(delta): 49.6757
+34 (QN/Block) 	Elapsed: 54.794	Loglikelihood: -2.27513e+08	(delta): 48.1058
+35 (QN/Block) 	Elapsed: 53.956	Loglikelihood: -2.27513e+08	(delta): 18.5976
+36 (QN/Block) 	Elapsed: 57.377	Loglikelihood: -2.27513e+08	(delta): 97.9826
+37 (QN/Block) 	Elapsed: 57.284	Loglikelihood: -2.27513e+08	(delta): 73.9594
+38 (QN/Block) 	Elapsed: 55.119	Loglikelihood: -2.27513e+08	(delta): 108.249
+39 (QN/Block) 	Elapsed: 58.166	Loglikelihood: -2.27513e+08	(delta): 36.4699
+40 (QN/Block) 	Elapsed: 56.118	Loglikelihood: -2.27513e+08	(delta): 84.5517
+41 (QN/Block) 	Elapsed: 55.443	Loglikelihood: -2.27513e+08	(delta): 52.9339
+42 (QN/Block) 	Elapsed: 55.256	Loglikelihood: -2.27512e+08	(delta): 59.7453
+43 (QN/Block) 	Elapsed: 53.651	Loglikelihood: -2.27512e+08	(delta): 25.3633
+44 (QN/Block) 	Elapsed: 54.223	Loglikelihood: -2.27512e+08	(delta): 74.3952
+45 (QN/Block) 	Elapsed: 54.132	Loglikelihood: -2.27512e+08	(delta): 45.5685
+46 (QN/Block) 	Elapsed: 55.882	Loglikelihood: -2.27512e+08	(delta): 82.4082
+47 (QN/Block) 	Elapsed: 56.854	Loglikelihood: -2.27512e+08	(delta): 61.2967
+48 (QN/Block) 	Elapsed: 57.732	Loglikelihood: -2.27512e+08	(delta): 97.2429
+49 (QN/Block) 	Elapsed: 58.108	Loglikelihood: -2.27512e+08	(delta): 45.4383
+50 (QN/Block) 	Elapsed: 58.008	Loglikelihood: -2.27512e+08	(delta): 103.286
+51 (QN/Block) 	Elapsed: 55.481	Loglikelihood: -2.27512e+08	(delta): 52.04
+52 (QN/Block) 	Elapsed: 55.196	Loglikelihood: -2.27512e+08	(delta): 74.2356
+53 (QN/Block) 	Elapsed: 54.554	Loglikelihood: -2.27512e+08	(delta): 32.522
+54 (QN/Block) 	Elapsed: 60.311	Loglikelihood: -2.27512e+08	(delta): 12.2424
+55 (QN/Block) 	Elapsed: 60.522	Loglikelihood: -2.27512e+08	(delta): 12.0163
+56 (QN/Block) 	Elapsed: 59.733	Loglikelihood: -2.27512e+08	(delta): 11.9467
+57 (QN/Block) 	Elapsed: 55.84	Loglikelihood: -2.27512e+08	(delta): 11.9146
+58 (QN/Block) 	Elapsed: 54.278	Loglikelihood: -2.27512e+08	(delta): 11.902
+59 (QN/Block) 	Elapsed: 53.796	Loglikelihood: -2.27512e+08	(delta): 11.8976
+60 (QN/Block) 	Elapsed: 55.303	Loglikelihood: -2.27512e+08	(delta): 11.901
+61 (QN/Block) 	Elapsed: 55.649	Loglikelihood: -2.27512e+08	(delta): 11.9082
+62 (QN/Block) 	Elapsed: 55.114	Loglikelihood: -2.27512e+08	(delta): 11.9155
+63 (QN/Block) 	Elapsed: 54.962	Loglikelihood: -2.27512e+08	(delta): 11.9248
+64 (QN/Block) 	Elapsed: 54.919	Loglikelihood: -2.27512e+08	(delta): 11.9368
+65 (QN/Block) 	Elapsed: 55.166	Loglikelihood: -2.27512e+08	(delta): 11.9515
+66 (QN/Block) 	Elapsed: 54.91	Loglikelihood: -2.27512e+08	(delta): 11.9688
+67 (QN/Block) 	Elapsed: 53.894	Loglikelihood: -2.27512e+08	(delta): 11.9876
+68 (QN/Block) 	Elapsed: 54.271	Loglikelihood: -2.27512e+08	(delta): 12.0071
+69 (QN/Block) 	Elapsed: 54.16	Loglikelihood: -2.27512e+08	(delta): 12.0252
+70 (QN/Block) 	Elapsed: 62.364	Loglikelihood: -2.27512e+08	(delta): 12.0396
+71 (QN/Block) 	Elapsed: 60.892	Loglikelihood: -2.27512e+08	(delta): 12.0548
+72 (QN/Block) 	Elapsed: 53.291	Loglikelihood: -2.27512e+08	(delta): 12.065
+73 (QN/Block) 	Elapsed: 58.094	Loglikelihood: -2.27512e+08	(delta): 12.0745
+74 (QN/Block) 	Elapsed: 57.736	Loglikelihood: -2.27511e+08	(delta): 12.0934
+75 (QN/Block) 	Elapsed: 55.38	Loglikelihood: -2.27511e+08	(delta): 12.1157
+76 (QN/Block) 	Elapsed: 55.831	Loglikelihood: -2.27511e+08	(delta): 12.1371
+77 (QN/Block) 	Elapsed: 56.811	Loglikelihood: -2.27511e+08	(delta): 12.1592
+78 (QN/Block) 	Elapsed: 54.616	Loglikelihood: -2.27511e+08	(delta): 12.1803
+79 (QN/Block) 	Elapsed: 53.998	Loglikelihood: -2.27511e+08	(delta): 12.2021
+80 (QN/Block) 	Elapsed: 54.683	Loglikelihood: -2.27511e+08	(delta): 12.2093
+81 (QN/Block) 	Elapsed: 55.282	Loglikelihood: -2.27511e+08	(delta): 12.2179
+82 (QN/Block) 	Elapsed: 56.3	Loglikelihood: -2.27511e+08	(delta): 12.2229
+83 (QN/Block) 	Elapsed: 55.968	Loglikelihood: -2.27511e+08	(delta): 12.2292
+84 (QN/Block) 	Elapsed: 55.257	Loglikelihood: -2.27511e+08	(delta): 12.2343
+85 (QN/Block) 	Elapsed: 55.758	Loglikelihood: -2.27511e+08	(delta): 12.2364
+86 (QN/Block) 	Elapsed: 55.938	Loglikelihood: -2.27511e+08	(delta): 12.2394
+87 (QN/Block) 	Elapsed: 56.648	Loglikelihood: -2.27511e+08	(delta): 12.2457
+88 (QN/Block) 	Elapsed: 56.266	Loglikelihood: -2.27511e+08	(delta): 12.2536
+89 (QN/Block) 	Elapsed: 58.875	Loglikelihood: -2.27511e+08	(delta): 12.2579
+90 (QN/Block) 	Elapsed: 57.28	Loglikelihood: -2.27511e+08	(delta): 12.2631
+91 (QN/Block) 	Elapsed: 55.036	Loglikelihood: -2.27511e+08	(delta): 12.2704
+92 (QN/Block) 	Elapsed: 56.827	Loglikelihood: -2.27511e+08	(delta): 12.2751
+93 (QN/Block) 	Elapsed: 54.579	Loglikelihood: -2.27511e+08	(delta): 12.2778
+94 (QN/Block) 	Elapsed: 56.523	Loglikelihood: -2.27511e+08	(delta): 12.2729
+95 (QN/Block) 	Elapsed: 55.603	Loglikelihood: -2.27511e+08	(delta): 12.2704
+96 (QN/Block) 	Elapsed: 56.814	Loglikelihood: -2.27511e+08	(delta): 12.2627
+97 (QN/Block) 	Elapsed: 53.752	Loglikelihood: -2.27511e+08	(delta): 12.2412
+98 (QN/Block) 	Elapsed: 54.813	Loglikelihood: -2.27511e+08	(delta): 12.2198
+99 (QN/Block) 	Elapsed: 56.534	Loglikelihood: -2.27511e+08	(delta): 12.1984
+100 (QN/Block) 	Elapsed: 55.954	Loglikelihood: -2.27511e+08	(delta): 12.1763
+101 (QN/Block) 	Elapsed: 55.351	Loglikelihood: -2.27511e+08	(delta): 12.1409
+102 (QN/Block) 	Elapsed: 55.689	Loglikelihood: -2.27511e+08	(delta): 12.0909
+103 (QN/Block) 	Elapsed: 52.894	Loglikelihood: -2.27511e+08	(delta): 12.0399
+104 (QN/Block) 	Elapsed: 54.618	Loglikelihood: -2.27511e+08	(delta): 11.9911
+105 (QN/Block) 	Elapsed: 53.72	Loglikelihood: -2.27511e+08	(delta): 11.9458
+106 (QN/Block) 	Elapsed: 55.549	Loglikelihood: -2.27511e+08	(delta): 117.621
+107 (QN/Block) 	Elapsed: 57.364	Loglikelihood: -2.27511e+08	(delta): 208.712
+108 (QN/Block) 	Elapsed: 55.87	Loglikelihood: -2.27511e+08	(delta): 133.052
+109 (QN/Block) 	Elapsed: 53.484	Loglikelihood: -2.27511e+08	(delta): 34.8262
+110 (QN/Block) 	Elapsed: 53.832	Loglikelihood: -2.27511e+08	(delta): 68.2762
+111 (QN/Block) 	Elapsed: 53.885	Loglikelihood: -2.2751e+08	(delta): 93.5563
+112 (QN/Block) 	Elapsed: 55.379	Loglikelihood: -2.2751e+08	(delta): 36.536
+113 (QN/Block) 	Elapsed: 52.44	Loglikelihood: -2.2751e+08	(delta): 67.0005
+114 (QN/Block) 	Elapsed: 54.594	Loglikelihood: -2.2751e+08	(delta): 43.233
+115 (QN/Block) 	Elapsed: 55.144	Loglikelihood: -2.2751e+08	(delta): 51.8358
+116 (QN/Block) 	Elapsed: 54.028	Loglikelihood: -2.2751e+08	(delta): 31.0052
+117 (QN/Block) 	Elapsed: 54.361	Loglikelihood: -2.2751e+08	(delta): 37.4185
+118 (QN/Block) 	Elapsed: 53.886	Loglikelihood: -2.2751e+08	(delta): 26.7971
+119 (QN/Block) 	Elapsed: 54.143	Loglikelihood: -2.2751e+08	(delta): 47.2583
+120 (QN/Block) 	Elapsed: 54.425	Loglikelihood: -2.2751e+08	(delta): 37.3313
+121 (QN/Block) 	Elapsed: 54.465	Loglikelihood: -2.2751e+08	(delta): 44.3255
+122 (QN/Block) 	Elapsed: 56.338	Loglikelihood: -2.2751e+08	(delta): 21.9077
+123 (QN/Block) 	Elapsed: 54.235	Loglikelihood: -2.2751e+08	(delta): 45.1553
+124 (QN/Block) 	Elapsed: 57.773	Loglikelihood: -2.2751e+08	(delta): 31.1788
+125 (QN/Block) 	Elapsed: 53.746	Loglikelihood: -2.2751e+08	(delta): 46.6767
+126 (QN/Block) 	Elapsed: 53.846	Loglikelihood: -2.2751e+08	(delta): 18.0037
+127 (QN/Block) 	Elapsed: 52.707	Loglikelihood: -2.2751e+08	(delta): 50.1881
+128 (QN/Block) 	Elapsed: 54.014	Loglikelihood: -2.2751e+08	(delta): 27.1872
+129 (QN/Block) 	Elapsed: 57.768	Loglikelihood: -2.2751e+08	(delta): 30.7344
+130 (QN/Block) 	Elapsed: 55.921	Loglikelihood: -2.2751e+08	(delta): 11.0662
+131 (QN/Block) 	Elapsed: 57.321	Loglikelihood: -2.2751e+08	(delta): 26.812
+132 (QN/Block) 	Elapsed: 55.966	Loglikelihood: -2.2751e+08	(delta): 57.9537
+133 (QN/Block) 	Elapsed: 55	Loglikelihood: -2.2751e+08	(delta): 30.0275
+134 (QN/Block) 	Elapsed: 52.897	Loglikelihood: -2.2751e+08	(delta): 2.60095
+135 (QN/Block) 	Elapsed: 57.638	Loglikelihood: -2.2751e+08	(delta): 11.2818
+136 (QN/Block) 	Elapsed: 56.024	Loglikelihood: -2.2751e+08	(delta): 14.2426
+137 (QN/Block) 	Elapsed: 54.801	Loglikelihood: -2.2751e+08	(delta): 28.6746
+138 (QN/Block) 	Elapsed: 52.746	Loglikelihood: -2.2751e+08	(delta): 21.0067
+139 (QN/Block) 	Elapsed: 53.349	Loglikelihood: -2.2751e+08	(delta): 3.34046
+140 (QN/Block) 	Elapsed: 57.216	Loglikelihood: -2.2751e+08	(delta): 4.67938
+141 (QN/Block) 	Elapsed: 53.024	Loglikelihood: -2.2751e+08	(delta): 16.942
+142 (QN/Block) 	Elapsed: 56.401	Loglikelihood: -2.2751e+08	(delta): 7.16493
+143 (QN/Block) 	Elapsed: 55.277	Loglikelihood: -2.2751e+08	(delta): 8.68882
+144 (QN/Block) 	Elapsed: 55.573	Loglikelihood: -2.2751e+08	(delta): 6.41714
+145 (QN/Block) 	Elapsed: 55.958	Loglikelihood: -2.2751e+08	(delta): 6.93093
+146 (QN/Block) 	Elapsed: 55.484	Loglikelihood: -2.2751e+08	(delta): 5.07946
+147 (QN/Block) 	Elapsed: 57.254	Loglikelihood: -2.2751e+08	(delta): 4.05295
+148 (QN/Block) 	Elapsed: 55.429	Loglikelihood: -2.2751e+08	(delta): 4.25492
+149 (QN/Block) 	Elapsed: 53.612	Loglikelihood: -2.27509e+08	(delta): 3.78312
+150 (QN/Block) 	Elapsed: 53.094	Loglikelihood: -2.27509e+08	(delta): 3.28739
+151 (QN/Block) 	Elapsed: 55.77	Loglikelihood: -2.27509e+08	(delta): 2.85758
+152 (QN/Block) 	Elapsed: 54.562	Loglikelihood: -2.27509e+08	(delta): 3.87632
+153 (QN/Block) 	Elapsed: 53.762	Loglikelihood: -2.27509e+08	(delta): 2.10299
+154 (QN/Block) 	Elapsed: 55.51	Loglikelihood: -2.27509e+08	(delta): 2.34869
+155 (QN/Block) 	Elapsed: 54.737	Loglikelihood: -2.27509e+08	(delta): 2.30189
+156 (QN/Block) 	Elapsed: 56.346	Loglikelihood: -2.27509e+08	(delta): 4.1139
+157 (QN/Block) 	Elapsed: 55.459	Loglikelihood: -2.27509e+08	(delta): 1.44388
+158 (QN/Block) 	Elapsed: 56.296	Loglikelihood: -2.27509e+08	(delta): 1.87824
+159 (QN/Block) 	Elapsed: 55.23	Loglikelihood: -2.27509e+08	(delta): 1.10944
+160 (QN/Block) 	Elapsed: 54.028	Loglikelihood: -2.27509e+08	(delta): 3.76984
+161 (QN/Block) 	Elapsed: 53.327	Loglikelihood: -2.27509e+08	(delta): 1.14341
+162 (QN/Block) 	Elapsed: 54.14	Loglikelihood: -2.27509e+08	(delta): 0.949965
+163 (QN/Block) 	Elapsed: 54.367	Loglikelihood: -2.27509e+08	(delta): 0.505749
+164 (QN/Block) 	Elapsed: 55.909	Loglikelihood: -2.27509e+08	(delta): 0.494301
+165 (QN/Block) 	Elapsed: 56.564	Loglikelihood: -2.27509e+08	(delta): 0.710558
+166 (QN/Block) 	Elapsed: 56.473	Loglikelihood: -2.27509e+08	(delta): 0.497357
+167 (QN/Block) 	Elapsed: 54.634	Loglikelihood: -2.27509e+08	(delta): 0.462636
+168 (QN/Block) 	Elapsed: 56.096	Loglikelihood: -2.27509e+08	(delta): 0.393072
+169 (QN/Block) 	Elapsed: 55.09	Loglikelihood: -2.27509e+08	(delta): 0.58816
+170 (QN/Block) 	Elapsed: 54.134	Loglikelihood: -2.27509e+08	(delta): 0.425027
+171 (QN/Block) 	Elapsed: 55.38	Loglikelihood: -2.27509e+08	(delta): 0.400047
+172 (QN/Block) 	Elapsed: 54.334	Loglikelihood: -2.27509e+08	(delta): 0.35872
+173 (QN/Block) 	Elapsed: 56.12	Loglikelihood: -2.27509e+08	(delta): 0.478001
+174 (QN/Block) 	Elapsed: 54.65	Loglikelihood: -2.27509e+08	(delta): 0.354874
+175 (QN/Block) 	Elapsed: 56.033	Loglikelihood: -2.27509e+08	(delta): 0.343222
+176 (QN/Block) 	Elapsed: 56.481	Loglikelihood: -2.27509e+08	(delta): 0.273205
+177 (QN/Block) 	Elapsed: 55.614	Loglikelihood: -2.27509e+08	(delta): 0.288852
+178 (QN/Block) 	Elapsed: 56.294	Loglikelihood: -2.27509e+08	(delta): 0.252321
+179 (QN/Block) 	Elapsed: 56.032	Loglikelihood: -2.27509e+08	(delta): 0.237783
+180 (QN/Block) 	Elapsed: 56.19	Loglikelihood: -2.27509e+08	(delta): 0.199665
+181 (QN/Block) 	Elapsed: 54.903	Loglikelihood: -2.27509e+08	(delta): 0.230194
+182 (QN/Block) 	Elapsed: 56.213	Loglikelihood: -2.27509e+08	(delta): 0.184849
+183 (QN/Block) 	Elapsed: 54.261	Loglikelihood: -2.27509e+08	(delta): 0.212354
+184 (QN/Block) 	Elapsed: 57.522	Loglikelihood: -2.27509e+08	(delta): 0.176426
+185 (QN/Block) 	Elapsed: 59.345	Loglikelihood: -2.27509e+08	(delta): 0.158801
+186 (QN/Block) 	Elapsed: 55.655	Loglikelihood: -2.27509e+08	(delta): 0.113655
+187 (QN/Block) 	Elapsed: 56.179	Loglikelihood: -2.27509e+08	(delta): 0.162445
+188 (QN/Block) 	Elapsed: 55.813	Loglikelihood: -2.27509e+08	(delta): 0.135582
+189 (QN/Block) 	Elapsed: 55.032	Loglikelihood: -2.27509e+08	(delta): 0.0675595
+190 (QN/Block) 	Elapsed: 56.133	Loglikelihood: -2.27509e+08	(delta): 0.0527573
+191 (QN/Block) 	Elapsed: 55.669	Loglikelihood: -2.27509e+08	(delta): 0.0732413
+192 (QN/Block) 	Elapsed: 57.478	Loglikelihood: -2.27509e+08	(delta): 0.0621421
+193 (QN/Block) 	Elapsed: 56.052	Loglikelihood: -2.27509e+08	(delta): 0.0277487
+194 (QN/Block) 	Elapsed: 55.918	Loglikelihood: -2.27509e+08	(delta): 0.0179058
+195 (QN/Block) 	Elapsed: 55.276	Loglikelihood: -2.27509e+08	(delta): 0.0142742
+196 (QN/Block) 	Elapsed: 55.076	Loglikelihood: -2.27509e+08	(delta): 0.0184447
+197 (QN/Block) 	Elapsed: 56.217	Loglikelihood: -2.27509e+08	(delta): 0.0189999
+198 (QN/Block) 	Elapsed: 58.484	Loglikelihood: -2.27509e+08	(delta): 0.010677
+199 (QN/Block) 	Elapsed: 57.058	Loglikelihood: -2.27509e+08	(delta): 0.00571868
+200 (QN/Block) 	Elapsed: 56.221	Loglikelihood: -2.27509e+08	(delta): 0.006134
+201 (QN/Block) 	Elapsed: 56.356	Loglikelihood: -2.27509e+08	(delta): 0.00873148
+202 (QN/Block) 	Elapsed: 52.578	Loglikelihood: -2.27509e+08	(delta): 0.00519919
+203 (QN/Block) 	Elapsed: 52.432	Loglikelihood: -2.27509e+08	(delta): 0.00262314
+204 (QN/Block) 	Elapsed: 52.046	Loglikelihood: -2.27509e+08	(delta): 0.00275326
+205 (QN/Block) 	Elapsed: 52.876	Loglikelihood: -2.27509e+08	(delta): 0.00402412
+206 (QN/Block) 	Elapsed: 53.636	Loglikelihood: -2.27509e+08	(delta): 0.00238505
+207 (QN/Block) 	Elapsed: 52.511	Loglikelihood: -2.27509e+08	(delta): 0.00121227
+208 (QN/Block) 	Elapsed: 52.893	Loglikelihood: -2.27509e+08	(delta): 0.00125572
+209 (QN/Block) 	Elapsed: 51.086	Loglikelihood: -2.27509e+08	(delta): 0.00182727
+210 (QN/Block) 	Elapsed: 52.666	Loglikelihood: -2.27509e+08	(delta): 0.00107628
+211 (QN/Block) 	Elapsed: 53.746	Loglikelihood: -2.27509e+08	(delta): 0.000561476
+212 (QN/Block) 	Elapsed: 52.712	Loglikelihood: -2.27509e+08	(delta): 0.000585228
+213 (QN/Block) 	Elapsed: 53.987	Loglikelihood: -2.27509e+08	(delta): 0.000830948
+214 (QN/Block) 	Elapsed: 52.006	Loglikelihood: -2.27509e+08	(delta): 0.000510573
+215 (QN/Block) 	Elapsed: 51.313	Loglikelihood: -2.27509e+08	(delta): 0.000262171
+216 (QN/Block) 	Elapsed: 51.779	Loglikelihood: -2.27509e+08	(delta): 0.000271112
+217 (QN/Block) 	Elapsed: 53.082	Loglikelihood: -2.27509e+08	(delta): 0.000387907
+218 (QN/Block) 	Elapsed: 56.245	Loglikelihood: -2.27509e+08	(delta): 0.000227809
+219 (QN/Block) 	Elapsed: 53.819	Loglikelihood: -2.27509e+08	(delta): 0.000123739
+220 (QN/Block) 	Elapsed: 56.883	Loglikelihood: -2.27509e+08	(delta): 0.000124604
+221 (QN/Block) 	Elapsed: 55.978	Loglikelihood: -2.27509e+08	(delta): 0.000182122
+222 (QN/Block) 	Elapsed: 56.618	Loglikelihood: -2.27509e+08	(delta): 0.000105977
+223 (QN/Block) 	Elapsed: 55.338	Loglikelihood: -2.27509e+08	(delta): 5.69224e-05
+Summary: 
+Converged in 223 iterations (12500.9 sec)
+Loglikelihood: -227509456.830986
+Fst divergences between estimated populations: 
+	Pop0	Pop1	Pop2	
+Pop0	
+Pop1	0.078	
+Pop2	0.036	0.059	
+Pop3	0.032	0.100	0.048	
+CV error (K=4): 0.48414
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 26.338	Loglikelihood: -2.43158e+08	(delta): 1.40966e+08
+2 (EM) 	Elapsed: 22.78	Loglikelihood: -2.35285e+08	(delta): 7.87363e+06
+3 (EM) 	Elapsed: 21.777	Loglikelihood: -2.33369e+08	(delta): 1.9158e+06
+4 (EM) 	Elapsed: 22.381	Loglikelihood: -2.32271e+08	(delta): 1.09743e+06
+5 (EM) 	Elapsed: 23.408	Loglikelihood: -2.31504e+08	(delta): 767781
+Initial loglikelihood: -2.31504e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 64.395	Loglikelihood: -2.28493e+08	(delta): 3.0103e+06
+2 (QN/Block) 	Elapsed: 64.421	Loglikelihood: -2.27612e+08	(delta): 881548
+3 (QN/Block) 	Elapsed: 62.887	Loglikelihood: -2.2742e+08	(delta): 191413
+4 (QN/Block) 	Elapsed: 64.216	Loglikelihood: -2.27298e+08	(delta): 122417
+5 (QN/Block) 	Elapsed: 63.3	Loglikelihood: -2.27234e+08	(delta): 64031.1
+6 (QN/Block) 	Elapsed: 63.763	Loglikelihood: -2.27214e+08	(delta): 19581.8
+7 (QN/Block) 	Elapsed: 64.345	Loglikelihood: -2.27197e+08	(delta): 17493.1
+8 (QN/Block) 	Elapsed: 69.354	Loglikelihood: -2.27187e+08	(delta): 9731.15
+9 (QN/Block) 	Elapsed: 66.15	Loglikelihood: -2.27181e+08	(delta): 5796.84
+10 (QN/Block) 	Elapsed: 64.47	Loglikelihood: -2.27176e+08	(delta): 5324.12
+11 (QN/Block) 	Elapsed: 66.941	Loglikelihood: -2.2717e+08	(delta): 6466.48
+12 (QN/Block) 	Elapsed: 67.47	Loglikelihood: -2.27166e+08	(delta): 3894.84
+13 (QN/Block) 	Elapsed: 68.42	Loglikelihood: -2.27163e+08	(delta): 2231.51
+14 (QN/Block) 	Elapsed: 64.565	Loglikelihood: -2.27162e+08	(delta): 1385.44
+15 (QN/Block) 	Elapsed: 68.84	Loglikelihood: -2.27161e+08	(delta): 1386.89
+16 (QN/Block) 	Elapsed: 65.63	Loglikelihood: -2.2716e+08	(delta): 607.076
+17 (QN/Block) 	Elapsed: 66.176	Loglikelihood: -2.2716e+08	(delta): 517.134
+18 (QN/Block) 	Elapsed: 64.978	Loglikelihood: -2.27159e+08	(delta): 384.109
+19 (QN/Block) 	Elapsed: 64.822	Loglikelihood: -2.27159e+08	(delta): 398.781
+20 (QN/Block) 	Elapsed: 65.263	Loglikelihood: -2.27159e+08	(delta): 238.223
+21 (QN/Block) 	Elapsed: 67.114	Loglikelihood: -2.27158e+08	(delta): 165.634
+22 (QN/Block) 	Elapsed: 67.209	Loglikelihood: -2.27158e+08	(delta): 217.701
+23 (QN/Block) 	Elapsed: 64.624	Loglikelihood: -2.27158e+08	(delta): 254.925
+24 (QN/Block) 	Elapsed: 63.044	Loglikelihood: -2.27158e+08	(delta): 116.6
+25 (QN/Block) 	Elapsed: 64.471	Loglikelihood: -2.27158e+08	(delta): 76.3867
+26 (QN/Block) 	Elapsed: 68.885	Loglikelihood: -2.27157e+08	(delta): 201.023
+27 (QN/Block) 	Elapsed: 68.626	Loglikelihood: -2.27157e+08	(delta): 235.025
+28 (QN/Block) 	Elapsed: 66.188	Loglikelihood: -2.27157e+08	(delta): 124.172
+29 (QN/Block) 	Elapsed: 65.913	Loglikelihood: -2.27157e+08	(delta): 79.0891
+30 (QN/Block) 	Elapsed: 65.498	Loglikelihood: -2.27157e+08	(delta): 34.7411
+31 (QN/Block) 	Elapsed: 66.39	Loglikelihood: -2.27157e+08	(delta): 22.9974
+32 (QN/Block) 	Elapsed: 67.861	Loglikelihood: -2.27157e+08	(delta): 40.3658
+33 (QN/Block) 	Elapsed: 69.674	Loglikelihood: -2.27157e+08	(delta): 16.8223
+34 (QN/Block) 	Elapsed: 65.533	Loglikelihood: -2.27157e+08	(delta): 8.40579
+35 (QN/Block) 	Elapsed: 67.329	Loglikelihood: -2.27157e+08	(delta): 7.37456
+36 (QN/Block) 	Elapsed: 66.948	Loglikelihood: -2.27157e+08	(delta): 11.7734
+37 (QN/Block) 	Elapsed: 69.125	Loglikelihood: -2.27157e+08	(delta): 4.89206
+38 (QN/Block) 	Elapsed: 67.321	Loglikelihood: -2.27157e+08	(delta): 3.73427
+39 (QN/Block) 	Elapsed: 67.364	Loglikelihood: -2.27157e+08	(delta): 1.16605
+40 (QN/Block) 	Elapsed: 66.573	Loglikelihood: -2.27157e+08	(delta): 2.71246
+41 (QN/Block) 	Elapsed: 66.848	Loglikelihood: -2.27157e+08	(delta): 1.12307
+42 (QN/Block) 	Elapsed: 66.934	Loglikelihood: -2.27157e+08	(delta): 7.42241
+43 (QN/Block) 	Elapsed: 66.218	Loglikelihood: -2.27157e+08	(delta): 18.4723
+44 (QN/Block) 	Elapsed: 67.801	Loglikelihood: -2.27157e+08	(delta): 17.4738
+45 (QN/Block) 	Elapsed: 66.384	Loglikelihood: -2.27157e+08	(delta): 15.1332
+46 (QN/Block) 	Elapsed: 65.062	Loglikelihood: -2.27157e+08	(delta): 1.70067
+47 (QN/Block) 	Elapsed: 66.413	Loglikelihood: -2.27157e+08	(delta): 0.562111
+48 (QN/Block) 	Elapsed: 67.522	Loglikelihood: -2.27157e+08	(delta): 0.941499
+49 (QN/Block) 	Elapsed: 69.821	Loglikelihood: -2.27157e+08	(delta): 0.579635
+50 (QN/Block) 	Elapsed: 65.317	Loglikelihood: -2.27157e+08	(delta): 0.437975
+51 (QN/Block) 	Elapsed: 69.933	Loglikelihood: -2.27157e+08	(delta): 0.29087
+52 (QN/Block) 	Elapsed: 68.416	Loglikelihood: -2.27157e+08	(delta): 0.328813
+53 (QN/Block) 	Elapsed: 66.811	Loglikelihood: -2.27157e+08	(delta): 0.375727
+54 (QN/Block) 	Elapsed: 67.425	Loglikelihood: -2.27157e+08	(delta): 0.432609
+55 (QN/Block) 	Elapsed: 66.304	Loglikelihood: -2.27157e+08	(delta): 0.499671
+56 (QN/Block) 	Elapsed: 66.179	Loglikelihood: -2.27157e+08	(delta): 0.571816
+57 (QN/Block) 	Elapsed: 65.601	Loglikelihood: -2.27157e+08	(delta): 0.653822
+58 (QN/Block) 	Elapsed: 72.592	Loglikelihood: -2.27157e+08	(delta): 0.759274
+59 (QN/Block) 	Elapsed: 68.907	Loglikelihood: -2.27157e+08	(delta): 0.891303
+60 (QN/Block) 	Elapsed: 64.186	Loglikelihood: -2.27157e+08	(delta): 1.03931
+61 (QN/Block) 	Elapsed: 66.059	Loglikelihood: -2.27157e+08	(delta): 1.19069
+62 (QN/Block) 	Elapsed: 67.17	Loglikelihood: -2.27157e+08	(delta): 1.30706
+63 (QN/Block) 	Elapsed: 64.727	Loglikelihood: -2.27157e+08	(delta): 1.39799
+64 (QN/Block) 	Elapsed: 67.001	Loglikelihood: -2.27157e+08	(delta): 1.48519
+65 (QN/Block) 	Elapsed: 66.811	Loglikelihood: -2.27157e+08	(delta): 1.56832
+66 (QN/Block) 	Elapsed: 67.034	Loglikelihood: -2.27157e+08	(delta): 3.88805
+67 (QN/Block) 	Elapsed: 66.004	Loglikelihood: -2.27157e+08	(delta): 5.19048
+68 (QN/Block) 	Elapsed: 65.925	Loglikelihood: -2.27157e+08	(delta): 1.24326
+69 (QN/Block) 	Elapsed: 67.98	Loglikelihood: -2.27157e+08	(delta): 1.74181
+70 (QN/Block) 	Elapsed: 68.513	Loglikelihood: -2.27157e+08	(delta): 3.67605
+71 (QN/Block) 	Elapsed: 71.654	Loglikelihood: -2.27157e+08	(delta): 1.03069
+72 (QN/Block) 	Elapsed: 73.628	Loglikelihood: -2.27157e+08	(delta): 0.72841
+73 (QN/Block) 	Elapsed: 71.166	Loglikelihood: -2.27157e+08	(delta): 0.268162
+74 (QN/Block) 	Elapsed: 72.016	Loglikelihood: -2.27157e+08	(delta): 0.192185
+75 (QN/Block) 	Elapsed: 72.204	Loglikelihood: -2.27157e+08	(delta): 0.163215
+76 (QN/Block) 	Elapsed: 72.766	Loglikelihood: -2.27157e+08	(delta): 0.0398316
+77 (QN/Block) 	Elapsed: 73.43	Loglikelihood: -2.27157e+08	(delta): 0.0542232
+78 (QN/Block) 	Elapsed: 73.123	Loglikelihood: -2.27157e+08	(delta): 0.00952014
+79 (QN/Block) 	Elapsed: 71.676	Loglikelihood: -2.27157e+08	(delta): 0.0295373
+80 (QN/Block) 	Elapsed: 71.799	Loglikelihood: -2.27157e+08	(delta): 0.00185061
+81 (QN/Block) 	Elapsed: 72.961	Loglikelihood: -2.27157e+08	(delta): 0.00195229
+82 (QN/Block) 	Elapsed: 73.69	Loglikelihood: -2.27157e+08	(delta): 0.000285029
+83 (QN/Block) 	Elapsed: 70.887	Loglikelihood: -2.27157e+08	(delta): 0.000697494
+84 (QN/Block) 	Elapsed: 68.378	Loglikelihood: -2.27157e+08	(delta): 0.000367016
+85 (QN/Block) 	Elapsed: 73.065	Loglikelihood: -2.27157e+08	(delta): 0.000248075
+86 (QN/Block) 	Elapsed: 69.378	Loglikelihood: -2.27157e+08	(delta): 4.49419e-05
+Summary: 
+Converged in 86 iterations (5966.82 sec)
+Loglikelihood: -227156800.988172
+Fst divergences between estimated populations: 
+	Pop0	Pop1	Pop2	Pop3	
+Pop0	
+Pop1	0.038	
+Pop2	0.030	0.040	
+Pop3	0.100	0.077	0.105	
+Pop4	0.044	0.060	0.049	0.110	
+CV error (K=5): 0.48864
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 29.72	Loglikelihood: -2.42934e+08	(delta): 1.35652e+08
+2 (EM) 	Elapsed: 29.643	Loglikelihood: -2.35099e+08	(delta): 7.83529e+06
+3 (EM) 	Elapsed: 30.83	Loglikelihood: -2.33321e+08	(delta): 1.77824e+06
+4 (EM) 	Elapsed: 27.516	Loglikelihood: -2.32297e+08	(delta): 1.02346e+06
+5 (EM) 	Elapsed: 28.222	Loglikelihood: -2.31563e+08	(delta): 734710
+Initial loglikelihood: -2.31563e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 87.929	Loglikelihood: -2.28175e+08	(delta): 3.38726e+06
+2 (QN/Block) 	Elapsed: 89.447	Loglikelihood: -2.27247e+08	(delta): 927882
+3 (QN/Block) 	Elapsed: 90.857	Loglikelihood: -2.27023e+08	(delta): 224081
+4 (QN/Block) 	Elapsed: 87.99	Loglikelihood: -2.26971e+08	(delta): 52765.1
+5 (QN/Block) 	Elapsed: 90.241	Loglikelihood: -2.26938e+08	(delta): 32734.1
+6 (QN/Block) 	Elapsed: 88.656	Loglikelihood: -2.26905e+08	(delta): 33114.4
+7 (QN/Block) 	Elapsed: 89.217	Loglikelihood: -2.26891e+08	(delta): 13307.1
+8 (QN/Block) 	Elapsed: 89.757	Loglikelihood: -2.26878e+08	(delta): 13858.3
+9 (QN/Block) 	Elapsed: 88.235	Loglikelihood: -2.26864e+08	(delta): 13973.7
+10 (QN/Block) 	Elapsed: 85.484	Loglikelihood: -2.26853e+08	(delta): 10127.3
+11 (QN/Block) 	Elapsed: 86.587	Loglikelihood: -2.26849e+08	(delta): 4664.5
+12 (QN/Block) 	Elapsed: 86.519	Loglikelihood: -2.26843e+08	(delta): 6258.34
+13 (QN/Block) 	Elapsed: 89.654	Loglikelihood: -2.26839e+08	(delta): 3322.26
+14 (QN/Block) 	Elapsed: 85.614	Loglikelihood: -2.26836e+08	(delta): 3228.17
+15 (QN/Block) 	Elapsed: 87.996	Loglikelihood: -2.26834e+08	(delta): 2099.26
+16 (QN/Block) 	Elapsed: 92.043	Loglikelihood: -2.26832e+08	(delta): 1858.7
+17 (QN/Block) 	Elapsed: 88.102	Loglikelihood: -2.26831e+08	(delta): 694.857
+18 (QN/Block) 	Elapsed: 89.34	Loglikelihood: -2.26831e+08	(delta): 464.434
+19 (QN/Block) 	Elapsed: 89.858	Loglikelihood: -2.2683e+08	(delta): 487.569
+20 (QN/Block) 	Elapsed: 87.152	Loglikelihood: -2.2683e+08	(delta): 557.41
+21 (QN/Block) 	Elapsed: 88.531	Loglikelihood: -2.2683e+08	(delta): 252.725
+22 (QN/Block) 	Elapsed: 85.872	Loglikelihood: -2.26829e+08	(delta): 235.363
+23 (QN/Block) 	Elapsed: 87.152	Loglikelihood: -2.26829e+08	(delta): 275.286
+24 (QN/Block) 	Elapsed: 87.186	Loglikelihood: -2.26829e+08	(delta): 200.88
+25 (QN/Block) 	Elapsed: 87.512	Loglikelihood: -2.26829e+08	(delta): 146.506
+26 (QN/Block) 	Elapsed: 88.325	Loglikelihood: -2.26829e+08	(delta): 105.037
+27 (QN/Block) 	Elapsed: 88.979	Loglikelihood: -2.26829e+08	(delta): 85.7773
+28 (QN/Block) 	Elapsed: 87.984	Loglikelihood: -2.26828e+08	(delta): 264.515
+29 (QN/Block) 	Elapsed: 89.887	Loglikelihood: -2.26828e+08	(delta): 453.962
+30 (QN/Block) 	Elapsed: 90.847	Loglikelihood: -2.26828e+08	(delta): 208.103
+31 (QN/Block) 	Elapsed: 91.038	Loglikelihood: -2.26827e+08	(delta): 147.314
+32 (QN/Block) 	Elapsed: 87.575	Loglikelihood: -2.26827e+08	(delta): 205.912
+33 (QN/Block) 	Elapsed: 91.093	Loglikelihood: -2.26827e+08	(delta): 337.833
+34 (QN/Block) 	Elapsed: 93.129	Loglikelihood: -2.26827e+08	(delta): 371.255
+35 (QN/Block) 	Elapsed: 88.894	Loglikelihood: -2.26826e+08	(delta): 134.052
+36 (QN/Block) 	Elapsed: 91.343	Loglikelihood: -2.26826e+08	(delta): 74.4314
+37 (QN/Block) 	Elapsed: 86.804	Loglikelihood: -2.26826e+08	(delta): 91.3267
+38 (QN/Block) 	Elapsed: 90.572	Loglikelihood: -2.26826e+08	(delta): 405.935
+39 (QN/Block) 	Elapsed: 89.914	Loglikelihood: -2.26826e+08	(delta): 228.054
+40 (QN/Block) 	Elapsed: 88.672	Loglikelihood: -2.26826e+08	(delta): 57.8557
+41 (QN/Block) 	Elapsed: 87.57	Loglikelihood: -2.26826e+08	(delta): 34.8664
+42 (QN/Block) 	Elapsed: 90.568	Loglikelihood: -2.26825e+08	(delta): 25.8572
+43 (QN/Block) 	Elapsed: 94.447	Loglikelihood: -2.26825e+08	(delta): 17.3023
+44 (QN/Block) 	Elapsed: 91.592	Loglikelihood: -2.26825e+08	(delta): 175.1
+45 (QN/Block) 	Elapsed: 87.413	Loglikelihood: -2.26825e+08	(delta): 82.6065
+46 (QN/Block) 	Elapsed: 90.546	Loglikelihood: -2.26825e+08	(delta): 41.2249
+47 (QN/Block) 	Elapsed: 87.169	Loglikelihood: -2.26825e+08	(delta): 125.492
+48 (QN/Block) 	Elapsed: 89.296	Loglikelihood: -2.26825e+08	(delta): 43.1874
+49 (QN/Block) 	Elapsed: 85.037	Loglikelihood: -2.26825e+08	(delta): 87.2289
+50 (QN/Block) 	Elapsed: 87.263	Loglikelihood: -2.26825e+08	(delta): 83.0907
+51 (QN/Block) 	Elapsed: 87.212	Loglikelihood: -2.26825e+08	(delta): 137.939
+52 (QN/Block) 	Elapsed: 84.932	Loglikelihood: -2.26825e+08	(delta): 53.1024
+53 (QN/Block) 	Elapsed: 83.771	Loglikelihood: -2.26825e+08	(delta): 45.2793
+54 (QN/Block) 	Elapsed: 84.973	Loglikelihood: -2.26825e+08	(delta): 52.84
+55 (QN/Block) 	Elapsed: 85.97	Loglikelihood: -2.26824e+08	(delta): 47.1208
+56 (QN/Block) 	Elapsed: 84.491	Loglikelihood: -2.26824e+08	(delta): 66.0068
+57 (QN/Block) 	Elapsed: 85.347	Loglikelihood: -2.26824e+08	(delta): 126.207
+58 (QN/Block) 	Elapsed: 85.674	Loglikelihood: -2.26824e+08	(delta): 173.726
+59 (QN/Block) 	Elapsed: 87.586	Loglikelihood: -2.26824e+08	(delta): 187.902
+60 (QN/Block) 	Elapsed: 87.795	Loglikelihood: -2.26824e+08	(delta): 10.9082
+61 (QN/Block) 	Elapsed: 90.868	Loglikelihood: -2.26824e+08	(delta): 13.2923
+62 (QN/Block) 	Elapsed: 87.359	Loglikelihood: -2.26824e+08	(delta): 52.9112
+63 (QN/Block) 	Elapsed: 91.434	Loglikelihood: -2.26824e+08	(delta): 131.146
+64 (QN/Block) 	Elapsed: 86.175	Loglikelihood: -2.26824e+08	(delta): 36.3871
+65 (QN/Block) 	Elapsed: 88.453	Loglikelihood: -2.26824e+08	(delta): 101.804
+66 (QN/Block) 	Elapsed: 86.44	Loglikelihood: -2.26824e+08	(delta): 16.3414
+67 (QN/Block) 	Elapsed: 86.17	Loglikelihood: -2.26824e+08	(delta): 14.5288
+68 (QN/Block) 	Elapsed: 88.409	Loglikelihood: -2.26824e+08	(delta): 22.898
+69 (QN/Block) 	Elapsed: 94.333	Loglikelihood: -2.26824e+08	(delta): 16.6016
+70 (QN/Block) 	Elapsed: 88.214	Loglikelihood: -2.26824e+08	(delta): 15.0687
+71 (QN/Block) 	Elapsed: 85.33	Loglikelihood: -2.26824e+08	(delta): 7.59789
+72 (QN/Block) 	Elapsed: 91.165	Loglikelihood: -2.26823e+08	(delta): 35.9552
+73 (QN/Block) 	Elapsed: 90.621	Loglikelihood: -2.26823e+08	(delta): 54.8497
+74 (QN/Block) 	Elapsed: 87.155	Loglikelihood: -2.26823e+08	(delta): 129.049
+75 (QN/Block) 	Elapsed: 89.874	Loglikelihood: -2.26823e+08	(delta): 192.69
+76 (QN/Block) 	Elapsed: 89.36	Loglikelihood: -2.26823e+08	(delta): 38.2579
+77 (QN/Block) 	Elapsed: 88.656	Loglikelihood: -2.26823e+08	(delta): 40.0207
+78 (QN/Block) 	Elapsed: 89.841	Loglikelihood: -2.26823e+08	(delta): 20.5913
+79 (QN/Block) 	Elapsed: 90.369	Loglikelihood: -2.26823e+08	(delta): 12.0752
+80 (QN/Block) 	Elapsed: 88.73	Loglikelihood: -2.26823e+08	(delta): 7.58603
+81 (QN/Block) 	Elapsed: 87.398	Loglikelihood: -2.26823e+08	(delta): 1.77757
+82 (QN/Block) 	Elapsed: 86.962	Loglikelihood: -2.26823e+08	(delta): 8.3898
+83 (QN/Block) 	Elapsed: 86.327	Loglikelihood: -2.26823e+08	(delta): 0.676202
+84 (QN/Block) 	Elapsed: 85.786	Loglikelihood: -2.26823e+08	(delta): 8.14009
+85 (QN/Block) 	Elapsed: 91.005	Loglikelihood: -2.26823e+08	(delta): 5.36306
+86 (QN/Block) 	Elapsed: 88.603	Loglikelihood: -2.26823e+08	(delta): 6.41556
+87 (QN/Block) 	Elapsed: 85.934	Loglikelihood: -2.26823e+08	(delta): 20.0915
+88 (QN/Block) 	Elapsed: 87.884	Loglikelihood: -2.26823e+08	(delta): 18.0842
+89 (QN/Block) 	Elapsed: 88.104	Loglikelihood: -2.26823e+08	(delta): 38.25
+90 (QN/Block) 	Elapsed: 89.115	Loglikelihood: -2.26823e+08	(delta): 97.8409
+91 (QN/Block) 	Elapsed: 87.933	Loglikelihood: -2.26823e+08	(delta): 174.093
+92 (QN/Block) 	Elapsed: 90.829	Loglikelihood: -2.26823e+08	(delta): 4.28223
+93 (QN/Block) 	Elapsed: 85.956	Loglikelihood: -2.26823e+08	(delta): 1.198
+94 (QN/Block) 	Elapsed: 86.694	Loglikelihood: -2.26823e+08	(delta): 0.601549
+95 (QN/Block) 	Elapsed: 86.26	Loglikelihood: -2.26823e+08	(delta): 0.545904
+96 (QN/Block) 	Elapsed: 86.75	Loglikelihood: -2.26823e+08	(delta): 0.174705
+97 (QN/Block) 	Elapsed: 85.698	Loglikelihood: -2.26823e+08	(delta): 0.365899
+98 (QN/Block) 	Elapsed: 86.342	Loglikelihood: -2.26823e+08	(delta): 0.101623
+99 (QN/Block) 	Elapsed: 86.409	Loglikelihood: -2.26823e+08	(delta): 0.162553
+100 (QN/Block) 	Elapsed: 86.608	Loglikelihood: -2.26823e+08	(delta): 0.0554311
+101 (QN/Block) 	Elapsed: 86.241	Loglikelihood: -2.26823e+08	(delta): 0.291753
+102 (QN/Block) 	Elapsed: 86.409	Loglikelihood: -2.26823e+08	(delta): 0.078245
+103 (QN/Block) 	Elapsed: 85.521	Loglikelihood: -2.26823e+08	(delta): 0.276546
+104 (QN/Block) 	Elapsed: 83.914	Loglikelihood: -2.26823e+08	(delta): 0.168436
+105 (QN/Block) 	Elapsed: 86.124	Loglikelihood: -2.26823e+08	(delta): 0.0605387
+106 (QN/Block) 	Elapsed: 86.306	Loglikelihood: -2.26823e+08	(delta): 0.0643086
+107 (QN/Block) 	Elapsed: 85.889	Loglikelihood: -2.26823e+08	(delta): 0.0738083
+108 (QN/Block) 	Elapsed: 86.188	Loglikelihood: -2.26823e+08	(delta): 0.0859042
+109 (QN/Block) 	Elapsed: 85.936	Loglikelihood: -2.26823e+08	(delta): 0.100473
+110 (QN/Block) 	Elapsed: 85.752	Loglikelihood: -2.26823e+08	(delta): 0.118453
+111 (QN/Block) 	Elapsed: 85.472	Loglikelihood: -2.26823e+08	(delta): 0.14095
+112 (QN/Block) 	Elapsed: 86.36	Loglikelihood: -2.26823e+08	(delta): 0.0992336
+113 (QN/Block) 	Elapsed: 84.269	Loglikelihood: -2.26823e+08	(delta): 0.0193181
+114 (QN/Block) 	Elapsed: 84.608	Loglikelihood: -2.26823e+08	(delta): 0.0113365
+115 (QN/Block) 	Elapsed: 84.509	Loglikelihood: -2.26823e+08	(delta): 0.00316009
+116 (QN/Block) 	Elapsed: 85.593	Loglikelihood: -2.26823e+08	(delta): 0.00296196
+117 (QN/Block) 	Elapsed: 87.386	Loglikelihood: -2.26823e+08	(delta): 0.00117201
+118 (QN/Block) 	Elapsed: 86.713	Loglikelihood: -2.26823e+08	(delta): 0.0041244
+119 (QN/Block) 	Elapsed: 85.604	Loglikelihood: -2.26823e+08	(delta): 0.0010519
+120 (QN/Block) 	Elapsed: 86.372	Loglikelihood: -2.26823e+08	(delta): 0.0035466
+121 (QN/Block) 	Elapsed: 86.976	Loglikelihood: -2.26823e+08	(delta): 0.000667423
+122 (QN/Block) 	Elapsed: 86.773	Loglikelihood: -2.26823e+08	(delta): 0.00167644
+123 (QN/Block) 	Elapsed: 86.808	Loglikelihood: -2.26823e+08	(delta): 0.000370413
+124 (QN/Block) 	Elapsed: 86.495	Loglikelihood: -2.26823e+08	(delta): 0.00073263
+125 (QN/Block) 	Elapsed: 88.053	Loglikelihood: -2.26823e+08	(delta): 0.000141948
+126 (QN/Block) 	Elapsed: 87.76	Loglikelihood: -2.26823e+08	(delta): 0.000159979
+127 (QN/Block) 	Elapsed: 87.316	Loglikelihood: -2.26823e+08	(delta): 8.14795e-05
+Summary: 
+Converged in 127 iterations (11359.4 sec)
+Loglikelihood: -226822584.681218
+Fst divergences between estimated populations: 
+	Pop0	Pop1	Pop2	Pop3	Pop4	
+Pop0	
+Pop1	0.065	
+Pop2	0.037	0.074	
+Pop3	0.047	0.070	0.053	
+Pop4	0.030	0.056	0.042	0.042	
+Pop5	0.096	0.122	0.075	0.099	0.103	
+CV error (K=6): 0.49453
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 34.259	Loglikelihood: -2.42736e+08	(delta): 1.32142e+08
+2 (EM) 	Elapsed: 34.12	Loglikelihood: -2.34924e+08	(delta): 7.81241e+06
+3 (EM) 	Elapsed: 33.796	Loglikelihood: -2.33244e+08	(delta): 1.67993e+06
+4 (EM) 	Elapsed: 32.458	Loglikelihood: -2.32272e+08	(delta): 972290
+5 (EM) 	Elapsed: 31.104	Loglikelihood: -2.31558e+08	(delta): 714011
+Initial loglikelihood: -2.31558e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 99.28	Loglikelihood: -2.27952e+08	(delta): 3.60526e+06
+2 (QN/Block) 	Elapsed: 94.431	Loglikelihood: -2.27138e+08	(delta): 814338
+3 (QN/Block) 	Elapsed: 95.516	Loglikelihood: -2.2684e+08	(delta): 297615
+4 (QN/Block) 	Elapsed: 93.364	Loglikelihood: -2.26738e+08	(delta): 102241
+5 (QN/Block) 	Elapsed: 95.122	Loglikelihood: -2.26681e+08	(delta): 57380.4
+6 (QN/Block) 	Elapsed: 101.38	Loglikelihood: -2.26628e+08	(delta): 52773.2
+7 (QN/Block) 	Elapsed: 93.93	Loglikelihood: -2.26599e+08	(delta): 28670.5
+8 (QN/Block) 	Elapsed: 90.014	Loglikelihood: -2.26572e+08	(delta): 26942.1
+9 (QN/Block) 	Elapsed: 97.146	Loglikelihood: -2.26554e+08	(delta): 18090.6
+10 (QN/Block) 	Elapsed: 104.419	Loglikelihood: -2.26545e+08	(delta): 9469.49
+11 (QN/Block) 	Elapsed: 96.911	Loglikelihood: -2.26537e+08	(delta): 7704.06
+12 (QN/Block) 	Elapsed: 92.93	Loglikelihood: -2.26532e+08	(delta): 5653.17
+13 (QN/Block) 	Elapsed: 100.591	Loglikelihood: -2.26527e+08	(delta): 4822.8
+14 (QN/Block) 	Elapsed: 105.337	Loglikelihood: -2.26524e+08	(delta): 2233.75
+15 (QN/Block) 	Elapsed: 98.317	Loglikelihood: -2.26522e+08	(delta): 2876.29
+16 (QN/Block) 	Elapsed: 95.466	Loglikelihood: -2.26519e+08	(delta): 2388.46
+17 (QN/Block) 	Elapsed: 92.341	Loglikelihood: -2.26517e+08	(delta): 2260.97
+18 (QN/Block) 	Elapsed: 93.012	Loglikelihood: -2.26515e+08	(delta): 1931.13
+19 (QN/Block) 	Elapsed: 91.95	Loglikelihood: -2.26514e+08	(delta): 1277.18
+20 (QN/Block) 	Elapsed: 90.68	Loglikelihood: -2.26512e+08	(delta): 2112.56
+21 (QN/Block) 	Elapsed: 94.362	Loglikelihood: -2.2651e+08	(delta): 1237.96
+22 (QN/Block) 	Elapsed: 101.611	Loglikelihood: -2.26509e+08	(delta): 1550.46
+23 (QN/Block) 	Elapsed: 92.462	Loglikelihood: -2.26508e+08	(delta): 656.521
+24 (QN/Block) 	Elapsed: 92.487	Loglikelihood: -2.26507e+08	(delta): 832.132
+25 (QN/Block) 	Elapsed: 91.299	Loglikelihood: -2.26507e+08	(delta): 615.396
+26 (QN/Block) 	Elapsed: 92.068	Loglikelihood: -2.26506e+08	(delta): 619.441
+27 (QN/Block) 	Elapsed: 91.565	Loglikelihood: -2.26505e+08	(delta): 1151.26
+28 (QN/Block) 	Elapsed: 92.104	Loglikelihood: -2.26504e+08	(delta): 763.244
+29 (QN/Block) 	Elapsed: 91.647	Loglikelihood: -2.26504e+08	(delta): 642.584
+30 (QN/Block) 	Elapsed: 92.704	Loglikelihood: -2.26503e+08	(delta): 451.685
+31 (QN/Block) 	Elapsed: 91.007	Loglikelihood: -2.26503e+08	(delta): 276.778
+32 (QN/Block) 	Elapsed: 95.97	Loglikelihood: -2.26502e+08	(delta): 435.302
+33 (QN/Block) 	Elapsed: 100.065	Loglikelihood: -2.26502e+08	(delta): 414.504
+34 (QN/Block) 	Elapsed: 94.806	Loglikelihood: -2.26502e+08	(delta): 423.706
+35 (QN/Block) 	Elapsed: 93.155	Loglikelihood: -2.26501e+08	(delta): 224.437
+36 (QN/Block) 	Elapsed: 93.608	Loglikelihood: -2.26501e+08	(delta): 256.562
+37 (QN/Block) 	Elapsed: 96.127	Loglikelihood: -2.26501e+08	(delta): 302.473
+38 (QN/Block) 	Elapsed: 101.358	Loglikelihood: -2.26501e+08	(delta): 214.544
+39 (QN/Block) 	Elapsed: 100.464	Loglikelihood: -2.265e+08	(delta): 211.893
+40 (QN/Block) 	Elapsed: 97.894	Loglikelihood: -2.265e+08	(delta): 195.461
+41 (QN/Block) 	Elapsed: 93.712	Loglikelihood: -2.265e+08	(delta): 264.92
+42 (QN/Block) 	Elapsed: 93.873	Loglikelihood: -2.265e+08	(delta): 55.7898
+43 (QN/Block) 	Elapsed: 93.694	Loglikelihood: -2.265e+08	(delta): 181.137
+44 (QN/Block) 	Elapsed: 98.73	Loglikelihood: -2.26499e+08	(delta): 268.238
+45 (QN/Block) 	Elapsed: 99.209	Loglikelihood: -2.26499e+08	(delta): 410.078
+46 (QN/Block) 	Elapsed: 98.049	Loglikelihood: -2.26498e+08	(delta): 624.615
+47 (QN/Block) 	Elapsed: 93.122	Loglikelihood: -2.26498e+08	(delta): 298.47
+48 (QN/Block) 	Elapsed: 94.087	Loglikelihood: -2.26498e+08	(delta): 265.817
+49 (QN/Block) 	Elapsed: 92.384	Loglikelihood: -2.26498e+08	(delta): 213.878
+50 (QN/Block) 	Elapsed: 101.579	Loglikelihood: -2.26497e+08	(delta): 250.167
+51 (QN/Block) 	Elapsed: 97.327	Loglikelihood: -2.26497e+08	(delta): 353.795
+52 (QN/Block) 	Elapsed: 92.668	Loglikelihood: -2.26497e+08	(delta): 105.844
+53 (QN/Block) 	Elapsed: 91.434	Loglikelihood: -2.26497e+08	(delta): 174.884
+54 (QN/Block) 	Elapsed: 92.615	Loglikelihood: -2.26497e+08	(delta): 121.523
+55 (QN/Block) 	Elapsed: 93.692	Loglikelihood: -2.26497e+08	(delta): 41.8315
+56 (QN/Block) 	Elapsed: 99.123	Loglikelihood: -2.26496e+08	(delta): 315.229
+57 (QN/Block) 	Elapsed: 101.187	Loglikelihood: -2.26496e+08	(delta): 101.4
+58 (QN/Block) 	Elapsed: 101.014	Loglikelihood: -2.26496e+08	(delta): 53.2401
+59 (QN/Block) 	Elapsed: 92.753	Loglikelihood: -2.26496e+08	(delta): 38.7987
+60 (QN/Block) 	Elapsed: 102.392	Loglikelihood: -2.26496e+08	(delta): 26.9194
+61 (QN/Block) 	Elapsed: 101.214	Loglikelihood: -2.26496e+08	(delta): 21.5693
+62 (QN/Block) 	Elapsed: 95.583	Loglikelihood: -2.26496e+08	(delta): 15.9428
+63 (QN/Block) 	Elapsed: 99.129	Loglikelihood: -2.26496e+08	(delta): 51.1062
+64 (QN/Block) 	Elapsed: 92.701	Loglikelihood: -2.26496e+08	(delta): 26.5882
+65 (QN/Block) 	Elapsed: 92.375	Loglikelihood: -2.26496e+08	(delta): 15.8516
+66 (QN/Block) 	Elapsed: 92.851	Loglikelihood: -2.26496e+08	(delta): 14.8718
+67 (QN/Block) 	Elapsed: 92.161	Loglikelihood: -2.26496e+08	(delta): 8.60285
+68 (QN/Block) 	Elapsed: 93.313	Loglikelihood: -2.26496e+08	(delta): 6.54334
+69 (QN/Block) 	Elapsed: 93.306	Loglikelihood: -2.26496e+08	(delta): 8.38166
+70 (QN/Block) 	Elapsed: 94.78	Loglikelihood: -2.26496e+08	(delta): 12.6404
+71 (QN/Block) 	Elapsed: 101.378	Loglikelihood: -2.26496e+08	(delta): 23.4756
+72 (QN/Block) 	Elapsed: 99.992	Loglikelihood: -2.26496e+08	(delta): 58.2158
+73 (QN/Block) 	Elapsed: 99.719	Loglikelihood: -2.26496e+08	(delta): 131.775
+74 (QN/Block) 	Elapsed: 106.752	Loglikelihood: -2.26496e+08	(delta): 11.588
+75 (QN/Block) 	Elapsed: 96.841	Loglikelihood: -2.26496e+08	(delta): 3.78495
+76 (QN/Block) 	Elapsed: 95.872	Loglikelihood: -2.26496e+08	(delta): 9.93213
+77 (QN/Block) 	Elapsed: 92.366	Loglikelihood: -2.26496e+08	(delta): 15.4052
+78 (QN/Block) 	Elapsed: 96.113	Loglikelihood: -2.26496e+08	(delta): 11.418
+79 (QN/Block) 	Elapsed: 98.422	Loglikelihood: -2.26496e+08	(delta): 14.3478
+80 (QN/Block) 	Elapsed: 99.899	Loglikelihood: -2.26496e+08	(delta): 2.31279
+81 (QN/Block) 	Elapsed: 94.961	Loglikelihood: -2.26496e+08	(delta): 4.33342
+82 (QN/Block) 	Elapsed: 94.087	Loglikelihood: -2.26496e+08	(delta): 1.95251
+83 (QN/Block) 	Elapsed: 103.149	Loglikelihood: -2.26496e+08	(delta): 1.48794
+84 (QN/Block) 	Elapsed: 93.697	Loglikelihood: -2.26496e+08	(delta): 0.59559
+85 (QN/Block) 	Elapsed: 92.752	Loglikelihood: -2.26496e+08	(delta): 1.5842
+86 (QN/Block) 	Elapsed: 98.045	Loglikelihood: -2.26496e+08	(delta): 0.707894
+87 (QN/Block) 	Elapsed: 100.644	Loglikelihood: -2.26496e+08	(delta): 0.616379
+88 (QN/Block) 	Elapsed: 94.341	Loglikelihood: -2.26496e+08	(delta): 0.370669
+89 (QN/Block) 	Elapsed: 98.404	Loglikelihood: -2.26496e+08	(delta): 0.245624
+90 (QN/Block) 	Elapsed: 99.803	Loglikelihood: -2.26496e+08	(delta): 0.184664
+91 (QN/Block) 	Elapsed: 101.718	Loglikelihood: -2.26496e+08	(delta): 0.299277
+92 (QN/Block) 	Elapsed: 103.102	Loglikelihood: -2.26496e+08	(delta): 0.119713
+93 (QN/Block) 	Elapsed: 95.642	Loglikelihood: -2.26496e+08	(delta): 0.1447
+94 (QN/Block) 	Elapsed: 104.294	Loglikelihood: -2.26496e+08	(delta): 0.0735749
+95 (QN/Block) 	Elapsed: 106.695	Loglikelihood: -2.26496e+08	(delta): 0.184647
+96 (QN/Block) 	Elapsed: 98.701	Loglikelihood: -2.26496e+08	(delta): 0.0498548
+97 (QN/Block) 	Elapsed: 96.56	Loglikelihood: -2.26496e+08	(delta): 0.140529
+98 (QN/Block) 	Elapsed: 102.472	Loglikelihood: -2.26496e+08	(delta): 0.0237242
+99 (QN/Block) 	Elapsed: 96.509	Loglikelihood: -2.26496e+08	(delta): 0.0686492
+100 (QN/Block) 	Elapsed: 90.851	Loglikelihood: -2.26496e+08	(delta): 0.0142485
+101 (QN/Block) 	Elapsed: 94.026	Loglikelihood: -2.26496e+08	(delta): 0.0910717
+102 (QN/Block) 	Elapsed: 93.42	Loglikelihood: -2.26496e+08	(delta): 0.00846061
+103 (QN/Block) 	Elapsed: 101.233	Loglikelihood: -2.26496e+08	(delta): 0.0263537
+104 (QN/Block) 	Elapsed: 97.209	Loglikelihood: -2.26496e+08	(delta): 0.00272173
+105 (QN/Block) 	Elapsed: 94.004	Loglikelihood: -2.26496e+08	(delta): 0.00805795
+106 (QN/Block) 	Elapsed: 98.501	Loglikelihood: -2.26496e+08	(delta): 0.00463718
+107 (QN/Block) 	Elapsed: 105.068	Loglikelihood: -2.26496e+08	(delta): 0.00647405
+108 (QN/Block) 	Elapsed: 95.505	Loglikelihood: -2.26496e+08	(delta): 0.00174475
+109 (QN/Block) 	Elapsed: 97.105	Loglikelihood: -2.26496e+08	(delta): 0.00369275
+110 (QN/Block) 	Elapsed: 95.88	Loglikelihood: -2.26496e+08	(delta): 0.00115618
+111 (QN/Block) 	Elapsed: 94.559	Loglikelihood: -2.26496e+08	(delta): 0.00358975
+112 (QN/Block) 	Elapsed: 95.188	Loglikelihood: -2.26496e+08	(delta): 0.00195912
+113 (QN/Block) 	Elapsed: 91.52	Loglikelihood: -2.26496e+08	(delta): 0.00157547
+114 (QN/Block) 	Elapsed: 92.479	Loglikelihood: -2.26496e+08	(delta): 0.000378996
+115 (QN/Block) 	Elapsed: 92.449	Loglikelihood: -2.26496e+08	(delta): 0.00197306
+116 (QN/Block) 	Elapsed: 94.944	Loglikelihood: -2.26496e+08	(delta): 0.00272858
+117 (QN/Block) 	Elapsed: 90.63	Loglikelihood: -2.26496e+08	(delta): 0.000518024
+118 (QN/Block) 	Elapsed: 98.446	Loglikelihood: -2.26496e+08	(delta): 4.54783e-05
+Summary: 
+Converged in 118 iterations (11600.6 sec)
+Loglikelihood: -226495503.041309
+Fst divergences between estimated populations: 
+	Pop0	Pop1	Pop2	Pop3	Pop4	Pop5	
+Pop0	
+Pop1	0.128	
+Pop2	0.076	0.095	
+Pop3	0.084	0.103	0.048	
+Pop4	0.076	0.090	0.030	0.043	
+Pop5	0.094	0.121	0.065	0.072	0.059	
+Pop6	0.085	0.080	0.036	0.056	0.037	0.073	
+CV error (K=7): 0.50144
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 40.8	Loglikelihood: -2.42394e+08	(delta): 1.29193e+08
+2 (EM) 	Elapsed: 41.735	Loglikelihood: -2.34615e+08	(delta): 7.77959e+06
+3 (EM) 	Elapsed: 41.204	Loglikelihood: -2.33059e+08	(delta): 1.55588e+06
+4 (EM) 	Elapsed: 43.001	Loglikelihood: -2.3217e+08	(delta): 888947
+5 (EM) 	Elapsed: 40.288	Loglikelihood: -2.31506e+08	(delta): 663755
+Initial loglikelihood: -2.31506e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 120.394	Loglikelihood: -2.27884e+08	(delta): 3.622e+06
+2 (QN/Block) 	Elapsed: 109.741	Loglikelihood: -2.26834e+08	(delta): 1.05051e+06
+3 (QN/Block) 	Elapsed: 112.489	Loglikelihood: -2.26565e+08	(delta): 268808
+4 (QN/Block) 	Elapsed: 113.716	Loglikelihood: -2.26463e+08	(delta): 101504
+5 (QN/Block) 	Elapsed: 118.357	Loglikelihood: -2.26405e+08	(delta): 58109.4
+6 (QN/Block) 	Elapsed: 120.871	Loglikelihood: -2.26353e+08	(delta): 51691.9
+7 (QN/Block) 	Elapsed: 123.786	Loglikelihood: -2.26326e+08	(delta): 27538.2
+8 (QN/Block) 	Elapsed: 119.868	Loglikelihood: -2.26303e+08	(delta): 22454
+9 (QN/Block) 	Elapsed: 121.181	Loglikelihood: -2.26284e+08	(delta): 19078.7
+10 (QN/Block) 	Elapsed: 122.776	Loglikelihood: -2.26272e+08	(delta): 11969.3
+11 (QN/Block) 	Elapsed: 114.787	Loglikelihood: -2.26261e+08	(delta): 11782.1
+12 (QN/Block) 	Elapsed: 119.585	Loglikelihood: -2.2625e+08	(delta): 10802.6
+13 (QN/Block) 	Elapsed: 114.134	Loglikelihood: -2.26243e+08	(delta): 6463.45
+14 (QN/Block) 	Elapsed: 113.394	Loglikelihood: -2.26237e+08	(delta): 5821.83
+15 (QN/Block) 	Elapsed: 115.337	Loglikelihood: -2.26232e+08	(delta): 5521.23
+16 (QN/Block) 	Elapsed: 113.453	Loglikelihood: -2.26223e+08	(delta): 8480.1
+17 (QN/Block) 	Elapsed: 115.365	Loglikelihood: -2.2622e+08	(delta): 3609.87
+18 (QN/Block) 	Elapsed: 115.636	Loglikelihood: -2.26216e+08	(delta): 3541.61
+19 (QN/Block) 	Elapsed: 115.703	Loglikelihood: -2.26212e+08	(delta): 4531.28
+20 (QN/Block) 	Elapsed: 115.63	Loglikelihood: -2.26207e+08	(delta): 4604.92
+21 (QN/Block) 	Elapsed: 116.816	Loglikelihood: -2.26204e+08	(delta): 3483.6
+22 (QN/Block) 	Elapsed: 118.002	Loglikelihood: -2.26201e+08	(delta): 2401.15
+23 (QN/Block) 	Elapsed: 116.5	Loglikelihood: -2.26199e+08	(delta): 2154.8
+24 (QN/Block) 	Elapsed: 115.397	Loglikelihood: -2.26197e+08	(delta): 1757.23
+25 (QN/Block) 	Elapsed: 115.862	Loglikelihood: -2.26196e+08	(delta): 1696.7
+26 (QN/Block) 	Elapsed: 114.285	Loglikelihood: -2.26194e+08	(delta): 1396.11
+27 (QN/Block) 	Elapsed: 114.348	Loglikelihood: -2.26192e+08	(delta): 2630.86
+28 (QN/Block) 	Elapsed: 114.309	Loglikelihood: -2.2619e+08	(delta): 1833.29
+29 (QN/Block) 	Elapsed: 115.724	Loglikelihood: -2.26189e+08	(delta): 967.779
+30 (QN/Block) 	Elapsed: 118.55	Loglikelihood: -2.26188e+08	(delta): 1089.01
+31 (QN/Block) 	Elapsed: 115.319	Loglikelihood: -2.26187e+08	(delta): 1052.66
+32 (QN/Block) 	Elapsed: 115.211	Loglikelihood: -2.26185e+08	(delta): 1297.94
+33 (QN/Block) 	Elapsed: 118.673	Loglikelihood: -2.26185e+08	(delta): 771.657
+34 (QN/Block) 	Elapsed: 115.496	Loglikelihood: -2.26184e+08	(delta): 302.474
+35 (QN/Block) 	Elapsed: 118.587	Loglikelihood: -2.26184e+08	(delta): 272.448
+36 (QN/Block) 	Elapsed: 122.071	Loglikelihood: -2.26184e+08	(delta): 412.41
+37 (QN/Block) 	Elapsed: 117.603	Loglikelihood: -2.26183e+08	(delta): 295.946
+38 (QN/Block) 	Elapsed: 116.186	Loglikelihood: -2.26183e+08	(delta): 314.244
+39 (QN/Block) 	Elapsed: 116.195	Loglikelihood: -2.26183e+08	(delta): 558.476
+40 (QN/Block) 	Elapsed: 117.815	Loglikelihood: -2.26182e+08	(delta): 544.724
+41 (QN/Block) 	Elapsed: 112.445	Loglikelihood: -2.26182e+08	(delta): 440.093
+42 (QN/Block) 	Elapsed: 114.956	Loglikelihood: -2.26181e+08	(delta): 987.894
+43 (QN/Block) 	Elapsed: 113.042	Loglikelihood: -2.26179e+08	(delta): 1557.67
+44 (QN/Block) 	Elapsed: 123.48	Loglikelihood: -2.26177e+08	(delta): 1607.35
+45 (QN/Block) 	Elapsed: 122.156	Loglikelihood: -2.26177e+08	(delta): 832.727
+46 (QN/Block) 	Elapsed: 110.166	Loglikelihood: -2.26176e+08	(delta): 471.218
+47 (QN/Block) 	Elapsed: 107.13	Loglikelihood: -2.26176e+08	(delta): 545.43
+48 (QN/Block) 	Elapsed: 105.913	Loglikelihood: -2.26175e+08	(delta): 964.065
+49 (QN/Block) 	Elapsed: 107.685	Loglikelihood: -2.26174e+08	(delta): 612.034
+50 (QN/Block) 	Elapsed: 109.586	Loglikelihood: -2.26173e+08	(delta): 597.824
+51 (QN/Block) 	Elapsed: 108.93	Loglikelihood: -2.26173e+08	(delta): 633.655
+52 (QN/Block) 	Elapsed: 107.827	Loglikelihood: -2.26172e+08	(delta): 710.494
+53 (QN/Block) 	Elapsed: 109.231	Loglikelihood: -2.26172e+08	(delta): 365.055
+54 (QN/Block) 	Elapsed: 108.183	Loglikelihood: -2.26171e+08	(delta): 372.486
+55 (QN/Block) 	Elapsed: 107.625	Loglikelihood: -2.26171e+08	(delta): 184.359
+56 (QN/Block) 	Elapsed: 109.163	Loglikelihood: -2.26171e+08	(delta): 223.04
+57 (QN/Block) 	Elapsed: 110.426	Loglikelihood: -2.26171e+08	(delta): 185.662
+58 (QN/Block) 	Elapsed: 113.484	Loglikelihood: -2.2617e+08	(delta): 281.752
+59 (QN/Block) 	Elapsed: 108.914	Loglikelihood: -2.2617e+08	(delta): 535.935
+60 (QN/Block) 	Elapsed: 111.804	Loglikelihood: -2.2617e+08	(delta): 129.356
+61 (QN/Block) 	Elapsed: 112.38	Loglikelihood: -2.2617e+08	(delta): 113.098
+62 (QN/Block) 	Elapsed: 111.369	Loglikelihood: -2.26169e+08	(delta): 115.303
+63 (QN/Block) 	Elapsed: 107.173	Loglikelihood: -2.26169e+08	(delta): 73.7853
+64 (QN/Block) 	Elapsed: 110.127	Loglikelihood: -2.26169e+08	(delta): 60.7049
+65 (QN/Block) 	Elapsed: 108.278	Loglikelihood: -2.26169e+08	(delta): 38.9139
+66 (QN/Block) 	Elapsed: 107.836	Loglikelihood: -2.26169e+08	(delta): 26.3277
+67 (QN/Block) 	Elapsed: 107.427	Loglikelihood: -2.26169e+08	(delta): 27.3298
+68 (QN/Block) 	Elapsed: 107.229	Loglikelihood: -2.26169e+08	(delta): 48.0039
+69 (QN/Block) 	Elapsed: 106.002	Loglikelihood: -2.26169e+08	(delta): 37.6237
+70 (QN/Block) 	Elapsed: 105.769	Loglikelihood: -2.26169e+08	(delta): 27.4938
+71 (QN/Block) 	Elapsed: 109.134	Loglikelihood: -2.26169e+08	(delta): 11.4349
+72 (QN/Block) 	Elapsed: 106.54	Loglikelihood: -2.26169e+08	(delta): 43.1788
+73 (QN/Block) 	Elapsed: 108.003	Loglikelihood: -2.26169e+08	(delta): 17.4779
+74 (QN/Block) 	Elapsed: 107.749	Loglikelihood: -2.26169e+08	(delta): 11.0125
+75 (QN/Block) 	Elapsed: 108.375	Loglikelihood: -2.26169e+08	(delta): 5.53774
+76 (QN/Block) 	Elapsed: 107.975	Loglikelihood: -2.26169e+08	(delta): 28.8419
+77 (QN/Block) 	Elapsed: 106.878	Loglikelihood: -2.26169e+08	(delta): 11.8567
+78 (QN/Block) 	Elapsed: 110.9	Loglikelihood: -2.26169e+08	(delta): 11.5098
+79 (QN/Block) 	Elapsed: 114.288	Loglikelihood: -2.26169e+08	(delta): 8.44605
+80 (QN/Block) 	Elapsed: 114.097	Loglikelihood: -2.26169e+08	(delta): 8.86131
+81 (QN/Block) 	Elapsed: 106.561	Loglikelihood: -2.26169e+08	(delta): 3.2066
+82 (QN/Block) 	Elapsed: 113.247	Loglikelihood: -2.26169e+08	(delta): 4.29895
+83 (QN/Block) 	Elapsed: 111.763	Loglikelihood: -2.26169e+08	(delta): 6.08506
+84 (QN/Block) 	Elapsed: 109.001	Loglikelihood: -2.26169e+08	(delta): 2.45261
+85 (QN/Block) 	Elapsed: 107.155	Loglikelihood: -2.26169e+08	(delta): 6.00245
+86 (QN/Block) 	Elapsed: 111.445	Loglikelihood: -2.26169e+08	(delta): 2.21255
+87 (QN/Block) 	Elapsed: 110.09	Loglikelihood: -2.26169e+08	(delta): 2.66683
+88 (QN/Block) 	Elapsed: 107.226	Loglikelihood: -2.26169e+08	(delta): 1.04389
+89 (QN/Block) 	Elapsed: 106.479	Loglikelihood: -2.26169e+08	(delta): 11.311
+90 (QN/Block) 	Elapsed: 108.148	Loglikelihood: -2.26169e+08	(delta): 8.17855
+91 (QN/Block) 	Elapsed: 108.786	Loglikelihood: -2.26169e+08	(delta): 3.14704
+92 (QN/Block) 	Elapsed: 106.816	Loglikelihood: -2.26169e+08	(delta): 1.88599
+93 (QN/Block) 	Elapsed: 109.72	Loglikelihood: -2.26169e+08	(delta): 6.55075
+94 (QN/Block) 	Elapsed: 110.521	Loglikelihood: -2.26169e+08	(delta): 3.0429
+95 (QN/Block) 	Elapsed: 108.083	Loglikelihood: -2.26169e+08	(delta): 0.70894
+96 (QN/Block) 	Elapsed: 108.889	Loglikelihood: -2.26169e+08	(delta): 1.98454
+97 (QN/Block) 	Elapsed: 110.952	Loglikelihood: -2.26169e+08	(delta): 1.07462
+98 (QN/Block) 	Elapsed: 106.776	Loglikelihood: -2.26169e+08	(delta): 0.930523
+99 (QN/Block) 	Elapsed: 105.67	Loglikelihood: -2.26169e+08	(delta): 0.496032
+100 (QN/Block) 	Elapsed: 105.204	Loglikelihood: -2.26169e+08	(delta): 1.38807
+101 (QN/Block) 	Elapsed: 106.673	Loglikelihood: -2.26169e+08	(delta): 1.00223
+102 (QN/Block) 	Elapsed: 108.443	Loglikelihood: -2.26169e+08	(delta): 1.27606
+103 (QN/Block) 	Elapsed: 106.794	Loglikelihood: -2.26169e+08	(delta): 0.598351
+104 (QN/Block) 	Elapsed: 107.744	Loglikelihood: -2.26169e+08	(delta): 2.97003
+105 (QN/Block) 	Elapsed: 108.891	Loglikelihood: -2.26169e+08	(delta): 1.20851
+106 (QN/Block) 	Elapsed: 107.136	Loglikelihood: -2.26169e+08	(delta): 1.64856
+107 (QN/Block) 	Elapsed: 104.79	Loglikelihood: -2.26169e+08	(delta): 3.04117
+108 (QN/Block) 	Elapsed: 106.291	Loglikelihood: -2.26169e+08	(delta): 8.14472
+109 (QN/Block) 	Elapsed: 106.259	Loglikelihood: -2.26169e+08	(delta): 12.4831
+110 (QN/Block) 	Elapsed: 107.794	Loglikelihood: -2.26169e+08	(delta): 5.20085
+111 (QN/Block) 	Elapsed: 110.076	Loglikelihood: -2.26169e+08	(delta): 2.27119
+112 (QN/Block) 	Elapsed: 112.369	Loglikelihood: -2.26169e+08	(delta): 3.27
+113 (QN/Block) 	Elapsed: 112.674	Loglikelihood: -2.26169e+08	(delta): 0.97302
+114 (QN/Block) 	Elapsed: 108.49	Loglikelihood: -2.26169e+08	(delta): 0.652845
+115 (QN/Block) 	Elapsed: 111.793	Loglikelihood: -2.26169e+08	(delta): 0.430562
+116 (QN/Block) 	Elapsed: 113.583	Loglikelihood: -2.26169e+08	(delta): 2.33208
+117 (QN/Block) 	Elapsed: 107.982	Loglikelihood: -2.26169e+08	(delta): 0.745502
+118 (QN/Block) 	Elapsed: 112.116	Loglikelihood: -2.26169e+08	(delta): 0.213306
+119 (QN/Block) 	Elapsed: 109.393	Loglikelihood: -2.26169e+08	(delta): 3.34576
+120 (QN/Block) 	Elapsed: 110.752	Loglikelihood: -2.26169e+08	(delta): 0.385959
+121 (QN/Block) 	Elapsed: 110.049	Loglikelihood: -2.26169e+08	(delta): 0.371912
+122 (QN/Block) 	Elapsed: 105.853	Loglikelihood: -2.26169e+08	(delta): 0.249481
+123 (QN/Block) 	Elapsed: 115.007	Loglikelihood: -2.26169e+08	(delta): 0.301643
+124 (QN/Block) 	Elapsed: 111.738	Loglikelihood: -2.26169e+08	(delta): 0.21842
+125 (QN/Block) 	Elapsed: 109.733	Loglikelihood: -2.26169e+08	(delta): 0.364736
+126 (QN/Block) 	Elapsed: 109.779	Loglikelihood: -2.26169e+08	(delta): 0.402625
+127 (QN/Block) 	Elapsed: 109.343	Loglikelihood: -2.26169e+08	(delta): 0.187356
+128 (QN/Block) 	Elapsed: 113.068	Loglikelihood: -2.26169e+08	(delta): 0.560818
+129 (QN/Block) 	Elapsed: 108.882	Loglikelihood: -2.26169e+08	(delta): 0.855591
+130 (QN/Block) 	Elapsed: 110.087	Loglikelihood: -2.26169e+08	(delta): 0.346282
+131 (QN/Block) 	Elapsed: 106.384	Loglikelihood: -2.26169e+08	(delta): 0.187733
+132 (QN/Block) 	Elapsed: 108.45	Loglikelihood: -2.26169e+08	(delta): 0.0784893
+133 (QN/Block) 	Elapsed: 112.519	Loglikelihood: -2.26169e+08	(delta): 0.212617
+134 (QN/Block) 	Elapsed: 112.423	Loglikelihood: -2.26169e+08	(delta): 0.132377
+135 (QN/Block) 	Elapsed: 110.799	Loglikelihood: -2.26169e+08	(delta): 0.23731
+136 (QN/Block) 	Elapsed: 109.46	Loglikelihood: -2.26169e+08	(delta): 0.0649126
+137 (QN/Block) 	Elapsed: 108.11	Loglikelihood: -2.26169e+08	(delta): 0.116376
+138 (QN/Block) 	Elapsed: 113.551	Loglikelihood: -2.26169e+08	(delta): 0.079772
+139 (QN/Block) 	Elapsed: 108.645	Loglikelihood: -2.26169e+08	(delta): 0.207571
+140 (QN/Block) 	Elapsed: 105.329	Loglikelihood: -2.26169e+08	(delta): 0.595604
+141 (QN/Block) 	Elapsed: 106.952	Loglikelihood: -2.26169e+08	(delta): 0.328729
+142 (QN/Block) 	Elapsed: 105.661	Loglikelihood: -2.26169e+08	(delta): 1.07996
+143 (QN/Block) 	Elapsed: 108.958	Loglikelihood: -2.26169e+08	(delta): 0.324689
+144 (QN/Block) 	Elapsed: 111.716	Loglikelihood: -2.26169e+08	(delta): 0.169929
+145 (QN/Block) 	Elapsed: 111.603	Loglikelihood: -2.26169e+08	(delta): 0.181112
+146 (QN/Block) 	Elapsed: 107.145	Loglikelihood: -2.26169e+08	(delta): 0.201706
+147 (QN/Block) 	Elapsed: 110.757	Loglikelihood: -2.26169e+08	(delta): 0.226716
+148 (QN/Block) 	Elapsed: 111.771	Loglikelihood: -2.26169e+08	(delta): 0.256533
+149 (QN/Block) 	Elapsed: 113.12	Loglikelihood: -2.26169e+08	(delta): 0.292281
+150 (QN/Block) 	Elapsed: 112.72	Loglikelihood: -2.26169e+08	(delta): 0.335335
+151 (QN/Block) 	Elapsed: 109.48	Loglikelihood: -2.26169e+08	(delta): 0.387795
+152 (QN/Block) 	Elapsed: 112.407	Loglikelihood: -2.26169e+08	(delta): 0.45325
+153 (QN/Block) 	Elapsed: 111.199	Loglikelihood: -2.26169e+08	(delta): 0.535723
+154 (QN/Block) 	Elapsed: 111.189	Loglikelihood: -2.26169e+08	(delta): 0.642392
+155 (QN/Block) 	Elapsed: 112.98	Loglikelihood: -2.26169e+08	(delta): 0.780516
+156 (QN/Block) 	Elapsed: 109.925	Loglikelihood: -2.26169e+08	(delta): 0.96281
+157 (QN/Block) 	Elapsed: 112.211	Loglikelihood: -2.26169e+08	(delta): 1.20699
+158 (QN/Block) 	Elapsed: 109.8	Loglikelihood: -2.26169e+08	(delta): 1.04085
+159 (QN/Block) 	Elapsed: 111.862	Loglikelihood: -2.26169e+08	(delta): 0.482308
+160 (QN/Block) 	Elapsed: 115.347	Loglikelihood: -2.26169e+08	(delta): 0.481524
+161 (QN/Block) 	Elapsed: 111.578	Loglikelihood: -2.26169e+08	(delta): 0.530882
+162 (QN/Block) 	Elapsed: 108.898	Loglikelihood: -2.26169e+08	(delta): 0.612668
+163 (QN/Block) 	Elapsed: 112.5	Loglikelihood: -2.26169e+08	(delta): 0.726486
+164 (QN/Block) 	Elapsed: 111.93	Loglikelihood: -2.26169e+08	(delta): 0.88197
+165 (QN/Block) 	Elapsed: 112.014	Loglikelihood: -2.26169e+08	(delta): 1.0969
+166 (QN/Block) 	Elapsed: 110.313	Loglikelihood: -2.26169e+08	(delta): 1.11574
+167 (QN/Block) 	Elapsed: 113.839	Loglikelihood: -2.26169e+08	(delta): 0.362017
+168 (QN/Block) 	Elapsed: 110.811	Loglikelihood: -2.26169e+08	(delta): 0.415962
+169 (QN/Block) 	Elapsed: 113.836	Loglikelihood: -2.26169e+08	(delta): 1.02253
+170 (QN/Block) 	Elapsed: 112.185	Loglikelihood: -2.26169e+08	(delta): 0.559101
+171 (QN/Block) 	Elapsed: 115.009	Loglikelihood: -2.26169e+08	(delta): 0.265057
+172 (QN/Block) 	Elapsed: 113.736	Loglikelihood: -2.26169e+08	(delta): 1.81801
+173 (QN/Block) 	Elapsed: 112.303	Loglikelihood: -2.26169e+08	(delta): 0.958639
+174 (QN/Block) 	Elapsed: 112.029	Loglikelihood: -2.26169e+08	(delta): 1.00821
+175 (QN/Block) 	Elapsed: 106.876	Loglikelihood: -2.26169e+08	(delta): 0.530267
+176 (QN/Block) 	Elapsed: 109.573	Loglikelihood: -2.26169e+08	(delta): 1.19236
+177 (QN/Block) 	Elapsed: 113.009	Loglikelihood: -2.26169e+08	(delta): 1.0033
+178 (QN/Block) 	Elapsed: 112.147	Loglikelihood: -2.26169e+08	(delta): 0.498552
+179 (QN/Block) 	Elapsed: 109.399	Loglikelihood: -2.26169e+08	(delta): 0.469724
+180 (QN/Block) 	Elapsed: 110.277	Loglikelihood: -2.26169e+08	(delta): 0.497286
+181 (QN/Block) 	Elapsed: 109.364	Loglikelihood: -2.26169e+08	(delta): 0.437304
+182 (QN/Block) 	Elapsed: 106.752	Loglikelihood: -2.26169e+08	(delta): 0.992119
+183 (QN/Block) 	Elapsed: 106.928	Loglikelihood: -2.26169e+08	(delta): 0.167555
+184 (QN/Block) 	Elapsed: 106.219	Loglikelihood: -2.26169e+08	(delta): 2.07863
+185 (QN/Block) 	Elapsed: 105.62	Loglikelihood: -2.26169e+08	(delta): 0.324017
+186 (QN/Block) 	Elapsed: 106.627	Loglikelihood: -2.26169e+08	(delta): 0.369739
+187 (QN/Block) 	Elapsed: 109.066	Loglikelihood: -2.26169e+08	(delta): 0.455945
+188 (QN/Block) 	Elapsed: 109.453	Loglikelihood: -2.26169e+08	(delta): 0.228598
+189 (QN/Block) 	Elapsed: 109.451	Loglikelihood: -2.26169e+08	(delta): 0.202535
+190 (QN/Block) 	Elapsed: 110.699	Loglikelihood: -2.26169e+08	(delta): 0.393189
+191 (QN/Block) 	Elapsed: 109.732	Loglikelihood: -2.26169e+08	(delta): 0.209283
+192 (QN/Block) 	Elapsed: 107.799	Loglikelihood: -2.26169e+08	(delta): 0.167655
+193 (QN/Block) 	Elapsed: 112.71	Loglikelihood: -2.26169e+08	(delta): 0.0747103
+194 (QN/Block) 	Elapsed: 109.438	Loglikelihood: -2.26169e+08	(delta): 0.234837
+195 (QN/Block) 	Elapsed: 110.162	Loglikelihood: -2.26169e+08	(delta): 0.307244
+196 (QN/Block) 	Elapsed: 109.585	Loglikelihood: -2.26169e+08	(delta): 0.157599
+197 (QN/Block) 	Elapsed: 108.515	Loglikelihood: -2.26169e+08	(delta): 0.0306329
+198 (QN/Block) 	Elapsed: 111.038	Loglikelihood: -2.26169e+08	(delta): 0.0800396
+199 (QN/Block) 	Elapsed: 113.151	Loglikelihood: -2.26169e+08	(delta): 0.610512
+200 (QN/Block) 	Elapsed: 111.268	Loglikelihood: -2.26169e+08	(delta): 0.288244
+201 (QN/Block) 	Elapsed: 112.426	Loglikelihood: -2.26169e+08	(delta): 0.109762
+202 (QN/Block) 	Elapsed: 109.794	Loglikelihood: -2.26169e+08	(delta): 0.178734
+203 (QN/Block) 	Elapsed: 110.243	Loglikelihood: -2.26169e+08	(delta): 0.496015
+204 (QN/Block) 	Elapsed: 112.73	Loglikelihood: -2.26169e+08	(delta): 0.580407
+205 (QN/Block) 	Elapsed: 114.174	Loglikelihood: -2.26169e+08	(delta): 0.55054
+206 (QN/Block) 	Elapsed: 107.064	Loglikelihood: -2.26169e+08	(delta): 1.85992
+207 (QN/Block) 	Elapsed: 112.964	Loglikelihood: -2.26169e+08	(delta): 0.902235
+208 (QN/Block) 	Elapsed: 114.974	Loglikelihood: -2.26169e+08	(delta): 0.868974
+209 (QN/Block) 	Elapsed: 108.781	Loglikelihood: -2.26169e+08	(delta): 1.12635
+210 (QN/Block) 	Elapsed: 111.827	Loglikelihood: -2.26169e+08	(delta): 1.49948
+211 (QN/Block) 	Elapsed: 109.788	Loglikelihood: -2.26169e+08	(delta): 1.51476
+212 (QN/Block) 	Elapsed: 110.955	Loglikelihood: -2.26169e+08	(delta): 2.04149
+213 (QN/Block) 	Elapsed: 111.459	Loglikelihood: -2.26169e+08	(delta): 4.07328
+214 (QN/Block) 	Elapsed: 111.633	Loglikelihood: -2.26169e+08	(delta): 1.09495
+215 (QN/Block) 	Elapsed: 107.911	Loglikelihood: -2.26169e+08	(delta): 0.934722
+216 (QN/Block) 	Elapsed: 107.486	Loglikelihood: -2.26169e+08	(delta): 4.01501
+217 (QN/Block) 	Elapsed: 111.201	Loglikelihood: -2.26169e+08	(delta): 1.9863
+218 (QN/Block) 	Elapsed: 108.479	Loglikelihood: -2.26169e+08	(delta): 3.8504
+219 (QN/Block) 	Elapsed: 108.179	Loglikelihood: -2.26169e+08	(delta): 2.76838
+220 (QN/Block) 	Elapsed: 109.985	Loglikelihood: -2.26169e+08	(delta): 0.543624
+221 (QN/Block) 	Elapsed: 107.953	Loglikelihood: -2.26169e+08	(delta): 0.393274
+222 (QN/Block) 	Elapsed: 109.202	Loglikelihood: -2.26169e+08	(delta): 0.389943
+223 (QN/Block) 	Elapsed: 106.86	Loglikelihood: -2.26169e+08	(delta): 0.392789
+224 (QN/Block) 	Elapsed: 106.195	Loglikelihood: -2.26169e+08	(delta): 0.397439
+225 (QN/Block) 	Elapsed: 107.405	Loglikelihood: -2.26169e+08	(delta): 0.403143
+226 (QN/Block) 	Elapsed: 111.465	Loglikelihood: -2.26169e+08	(delta): 0.332969
+227 (QN/Block) 	Elapsed: 109.593	Loglikelihood: -2.26169e+08	(delta): 3.1545
+228 (QN/Block) 	Elapsed: 110.046	Loglikelihood: -2.26169e+08	(delta): 5.09139
+229 (QN/Block) 	Elapsed: 109.063	Loglikelihood: -2.26169e+08	(delta): 1.41981
+230 (QN/Block) 	Elapsed: 110.374	Loglikelihood: -2.26169e+08	(delta): 0.97675
+231 (QN/Block) 	Elapsed: 107.906	Loglikelihood: -2.26169e+08	(delta): 0.44113
+232 (QN/Block) 	Elapsed: 109.289	Loglikelihood: -2.26169e+08	(delta): 0.185145
+233 (QN/Block) 	Elapsed: 106.829	Loglikelihood: -2.26169e+08	(delta): 0.72525
+234 (QN/Block) 	Elapsed: 110.204	Loglikelihood: -2.26169e+08	(delta): 0.169574
+235 (QN/Block) 	Elapsed: 105.878	Loglikelihood: -2.26169e+08	(delta): 0.79851
+236 (QN/Block) 	Elapsed: 108.808	Loglikelihood: -2.26169e+08	(delta): 0.0744352
+237 (QN/Block) 	Elapsed: 109.114	Loglikelihood: -2.26169e+08	(delta): 0.169784
+238 (QN/Block) 	Elapsed: 111.541	Loglikelihood: -2.26169e+08	(delta): 0.0248218
+239 (QN/Block) 	Elapsed: 109.029	Loglikelihood: -2.26169e+08	(delta): 0.0802502
+240 (QN/Block) 	Elapsed: 110.087	Loglikelihood: -2.26169e+08	(delta): 0.0197795
+241 (QN/Block) 	Elapsed: 111.63	Loglikelihood: -2.26169e+08	(delta): 0.0565789
+242 (QN/Block) 	Elapsed: 110.989	Loglikelihood: -2.26169e+08	(delta): 0.0107075
+243 (QN/Block) 	Elapsed: 108.276	Loglikelihood: -2.26169e+08	(delta): 0.0168344
+244 (QN/Block) 	Elapsed: 114.011	Loglikelihood: -2.26169e+08	(delta): 0.00436062
+245 (QN/Block) 	Elapsed: 111.85	Loglikelihood: -2.26169e+08	(delta): 0.0136713
+246 (QN/Block) 	Elapsed: 109.867	Loglikelihood: -2.26169e+08	(delta): 0.00429234
+247 (QN/Block) 	Elapsed: 107.281	Loglikelihood: -2.26169e+08	(delta): 0.00656915
+248 (QN/Block) 	Elapsed: 115.174	Loglikelihood: -2.26169e+08	(delta): 0.00064081
+249 (QN/Block) 	Elapsed: 112.03	Loglikelihood: -2.26169e+08	(delta): 0.000786453
+250 (QN/Block) 	Elapsed: 110.626	Loglikelihood: -2.26169e+08	(delta): 0.000613958
+251 (QN/Block) 	Elapsed: 113.161	Loglikelihood: -2.26169e+08	(delta): 0.0012621
+252 (QN/Block) 	Elapsed: 112.215	Loglikelihood: -2.26169e+08	(delta): 0.000151336
+253 (QN/Block) 	Elapsed: 108.498	Loglikelihood: -2.26169e+08	(delta): 0.00013262
+254 (QN/Block) 	Elapsed: 110.442	Loglikelihood: -2.26169e+08	(delta): 6.33299e-05
+Summary: 
+Converged in 254 iterations (28543.4 sec)
+Loglikelihood: -226168783.839381
+Fst divergences between estimated populations: 
+	Pop0	Pop1	Pop2	Pop3	Pop4	Pop5	Pop6	
+Pop0	
+Pop1	0.093	
+Pop2	0.032	0.098	
+Pop3	0.038	0.079	0.037	
+Pop4	0.066	0.125	0.072	0.079	
+Pop5	0.065	0.125	0.072	0.079	0.093	
+Pop6	0.043	0.100	0.051	0.055	0.081	0.084	
+Pop7	0.039	0.097	0.045	0.050	0.074	0.074	0.053	
+CV error (K=8): 0.50460
+Writing output files.
+****                   ADMIXTURE Version 1.3.0                  ****
+****                    Copyright 2008-2015                     ****
+****           David Alexander, Suyash Shringarpure,            ****
+****                John  Novembre, Ken Lange                   ****
+****                                                            ****
+****                 Please cite our paper!                     ****
+****   Information at www.genetics.ucla.edu/software/admixture  ****
+
+Cross-validation will be performed.  Folds=5.
+Parallel execution requested.  Will use 8 threads.
+Random seed: 43
+Point estimation method: Block relaxation algorithm
+Convergence acceleration algorithm: QuasiNewton, 3 secant conditions
+Point estimation will terminate when objective function delta < 0.0001
+Estimation of standard errors disabled; will compute point estimates only.
+Size of G: 553x549850
+Performing five EM steps to prime main algorithm
+1 (EM) 	Elapsed: 42.533	Loglikelihood: -2.42142e+08	(delta): 1.26979e+08
+2 (EM) 	Elapsed: 42.019	Loglikelihood: -2.34386e+08	(delta): 7.75519e+06
+3 (EM) 	Elapsed: 40.964	Loglikelihood: -2.32912e+08	(delta): 1.47467e+06
+4 (EM) 	Elapsed: 42.45	Loglikelihood: -2.32073e+08	(delta): 839082
+5 (EM) 	Elapsed: 40.423	Loglikelihood: -2.31436e+08	(delta): 637106
+Initial loglikelihood: -2.31436e+08
+Starting main algorithm
+1 (QN/Block) 	Elapsed: 121.787	Loglikelihood: -2.27434e+08	(delta): 4.00156e+06
+2 (QN/Block) 	Elapsed: 118.933	Loglikelihood: -2.26491e+08	(delta): 943466
+3 (QN/Block) 	Elapsed: 126.399	Loglikelihood: -2.26245e+08	(delta): 245042
+4 (QN/Block) 	Elapsed: 123.94	Loglikelihood: -2.26147e+08	(delta): 98629.5
+5 (QN/Block) 	Elapsed: 126.195	Loglikelihood: -2.26079e+08	(delta): 68139.7
+6 (QN/Block) 	Elapsed: 124.528	Loglikelihood: -2.26026e+08	(delta): 53149.8
+7 (QN/Block) 	Elapsed: 125.574	Loglikelihood: -2.25989e+08	(delta): 36420.2
+8 (QN/Block) 	Elapsed: 121.913	Loglikelihood: -2.25964e+08	(delta): 25518
+9 (QN/Block) 	Elapsed: 124.476	Loglikelihood: -2.25925e+08	(delta): 38172.9
+10 (QN/Block) 	Elapsed: 121.23	Loglikelihood: -2.25912e+08	(delta): 13220.5
+11 (QN/Block) 	Elapsed: 119.627	Loglikelihood: -2.25901e+08	(delta): 11700.2
+12 (QN/Block) 	Elapsed: 121.366	Loglikelihood: -2.25891e+08	(delta): 9597.04
+13 (QN/Block) 	Elapsed: 120.116	Loglikelihood: -2.25885e+08	(delta): 6059.73
+14 (QN/Block) 	Elapsed: 123.294	Loglikelihood: -2.2588e+08	(delta): 4561.97
+15 (QN/Block) 	Elapsed: 126.018	Loglikelihood: -2.25876e+08	(delta): 3912.53
+16 (QN/Block) 	Elapsed: 125.558	Loglikelihood: -2.25874e+08	(delta): 2657.39
+17 (QN/Block) 	Elapsed: 119.64	Loglikelihood: -2.25871e+08	(delta): 2283.39
+18 (QN/Block) 	Elapsed: 125.027	Loglikelihood: -2.25869e+08	(delta): 2281.15
+19 (QN/Block) 	Elapsed: 123.463	Loglikelihood: -2.25867e+08	(delta): 2317.94

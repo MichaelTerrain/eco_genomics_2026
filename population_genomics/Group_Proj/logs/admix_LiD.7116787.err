@@ -1,0 +1,2 @@
+/var/spool/slurm/d/job7116787/slurm_script: line 44: 688578 Killed                  admixture --cv -j1 "${INPUT}" "${K}" > "admixture_${PREFIX}_K${K}.out" 2>&1
+[2026-12-10T19:48:41.534] error: Detected 1 oom_kill event in StepId=7116787.batch. Some of the step tasks have been OOM Killed.

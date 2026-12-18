@@ -1,0 +1,2 @@
+/gpfs1/sw/rh9/lmod/9.4.2/init/bash: line 93: PS1: unbound variable
+[2026-12-10T10:10:24.150] error: *** JOB 7109127 ON node304 CANCELLED AT 2026-12-10T10:10:24 DUE to SIGNAL Terminated ***

@@ -1,0 +1,7 @@
+/var/spool/slurm/d/job7116615/slurm_script: line 38: 953369 Killed                  admixture --cv -j1 "${INPUT}" "${K}" > "admixture_${PREFIX}_K${K}.out" 2>&1
+/var/spool/slurm/d/job7116615/slurm_script: line 44: 953337 Killed                  admixture --cv -j1 "${INPUT}" "${K}" > "admixture_${PREFIX}_K${K}.out" 2>&1
+/var/spool/slurm/d/job7116615/slurm_script: line 44: 953349 Killed                  admixture --cv -j1 "${INPUT}" "${K}" > "admixture_${PREFIX}_K${K}.out" 2>&1
+/var/spool/slurm/d/job7116615/slurm_script: line 44: 953341 Killed                  admixture --cv -j1 "${INPUT}" "${K}" > "admixture_${PREFIX}_K${K}.out" 2>&1
+/var/spool/slurm/d/job7116615/slurm_script: line 44: 953345 Killed                  admixture --cv -j1 "${INPUT}" "${K}" > "admixture_${PREFIX}_K${K}.out" 2>&1
+[2026-12-11T10:18:19.011] error: *** JOB 7116615 ON node302 CANCELLED AT 2026-12-11T10:18:19 DUE TO TIME LIMIT ***
+[2026-12-11T10:18:19.020] error: Detected 7 oom_kill events in StepId=7116615.batch. Some of the step tasks have been OOM Killed.

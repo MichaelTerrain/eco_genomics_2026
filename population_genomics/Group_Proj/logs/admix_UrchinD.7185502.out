@@ -1,0 +1,12 @@
+Starting UrchinD: UrchinD_02.bed
+Running UrchinD_02.bed K=5
+Running UrchinD_02.bed K=4
+Running UrchinD_02.bed K=3
+Running UrchinD_02.bed K=2
+Running UrchinD_02.bed K=1
+K=1, CV error=0.46840
+K=2, CV error=0.48654
+K=3, CV error=0.51539
+K=4, CV error=0.53666
+K=5, CV error=0.56507
+Finished UrchinD
